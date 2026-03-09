@@ -1010,6 +1010,348 @@
 
   <script src="main.js"></script>
 
+  <script>
+    // Experience data
+    const experiencesData = [
+      {
+        company: "Buffalo Soldiers",
+        role: "UI/UX Designer",
+        description:
+          "I work as a UI/UX Designer, focused on crafting user-centered digital experiences that are both visually appealing and highly functional. My role involves understanding user needs, translating them into intuitive interfaces, and collaborating closely with developers and product teams to deliver seamless designs. I specialize in creating wireframes, interactive prototypes, and polished UI designs while ensuring accessibility and responsiveness across platforms. My goal is to blend creativity with usability, making products simple, engaging, and impactful for end users.",
+        duration: "Duration: July 2025 - Present",
+        link: "#",
+      },
+      {
+        company: "Mr Button",
+        role: "UI  UX  Designer Intern",
+        description:
+          "Contributed to the website redesign of MR Button, designed the website for their sister brand Monteil, and created graphics for their upcoming t-shirt collections. Also developed banners and social media posts to support their digital marketing campaigns.",
+        duration: "Duration: Jan 2025 - April 2025",
+        link: "#",
+      },
+      {
+        company: "Freelancer",
+        role: "Graphic Designer & UI/UX Designer",
+        description:
+          "Provided tailored design solutions for various clients, specializing in graphic design and UI/UX development. Created visually compelling graphics and intuitive user interfaces that enhance user experience and engagement. Collaborated closely with clients to understand their vision and deliver high-quality designs on time, leveraging industry best practices to ensure functionality and aesthetic appeal.",
+        duration: "Duration: 2022 - Present",
+        link: "#",
+      },
+      {
+        company: "University Living",
+        role: "Visual Communication Intern",
+        description:
+          "Assisted in the development of visual content for marketing and promotional materials. Collaborated with the design team to create engaging graphics and layouts, enhancing brand visibility across various platforms. Gained hands-on experience in graphic design and UI/UX design, contributing to projects that improved communication strategies and user engagement.",
+        duration: "Duration: June 2024 - July 2024 ",
+        link: "#",
+      },
+      {
+        company: "Bharat Tex",
+        role: "Volunteer Visual Merchandiser",
+        description:
+          "Assisted in creating visually appealing displays to enhance product visibility and customer engagement. Collaborated with the team to design and implement merchandising strategies that aligned with seasonal themes and promotions, effectively showcasing the brand's offerings and driving sales.",
+        duration: "Duration: March 2024",
+        link: "#",
+      },
+      {
+        company: "Design Koktail",
+        role: "Graphic Designer",
+        description:
+          "Developed innovative visual concepts and designs for a variety of projects, including branding, marketing materials, and digital content. Collaborated with cross-functional teams to ensure design alignment with client goals and brand identity. Utilized industry-standard design software to create engaging graphics that effectively communicated messages and enhanced overall user experience.",
+        duration: "Duration: June 2023 - August 2023 ",
+        link: "#",
+      },
+      {
+        company: "Simmi Foundation",
+        role: "Graphic Designer",
+        description:
+          "Created impactful visual content for marketing campaigns and promotional materials, supporting the foundation’s mission. Collaborated with team members to develop graphics that effectively communicated messages and engaged the community, enhancing overall brand visibility and outreach efforts.",
+        duration: "Duration: February 2023 - May 2023",
+        link: "#",
+      },
+      {
+        company: "Unique Power",
+        role: "Graphic Designer & Video Editor",
+        description:
+          "Developed visually compelling graphics and edited engaging video content for promotional campaigns. Collaborated with the creative team to create cohesive branding materials, ensuring alignment with marketing objectives. Utilized design and editing software to produce high-quality visuals that enhanced audience engagement and effectively conveyed the brand's message.",
+        duration: "Duration: August 2023 - September 2023",
+        link: "#",
+      },
+    ];
+
+    // Projects data
+    const projectsData = [
+      {
+        title: "Kohinoor Indian Dark Rum - UI/UX Design",
+        description:
+          "Kohinoor Indian Dark Rum is a premium dark rum brand that is known for its unique flavor and quality. This project is a UI/UX design for the brand's website.",
+        url: "https://kohinoorindianrum.com/",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/kohinoor.png",
+        imageAlt: "Kohinoor Indian Dark Rum - UI/UX Design",
+      },
+      {
+        title: "Nasscom Technology - UI/UX Design",
+        description:
+          "UI design for the NASSCOM Technology & Leadership Forum, a leading technology event that connects innovation, leadership, and industry insights.",
+        url: "https://www.nasscom.in/ntlf/",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/nasscom.png",
+        imageAlt: "Nasscom Technology - UI/UX Design",
+      },
+      {
+        title: "Cyber Suraksha Drive - Security Awareness Campaign UI/UX Design",
+        description:
+          "UI design for Data Security Council of India’s Cyber Security Awareness Month 2025 campaign, a nationwide initiative promoting digital safety and educating citizens about online threats and cybersecurity best practices.",
+        url: "https://www.dsci.in/cyber-security-awareness-month-2025/",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/dsci.png",
+        imageAlt: "Cyber Suraksha Drive",
+      },
+      {
+        title: "GHD Infra - UI/UX Design",
+        description:
+          "UI design for GHD Group, showcasing luxurious vacation homes and premium communities in Goa with a focus on comfort, modern design, and strong investment value.",
+          url: "https://ghdinfra.com/",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/ghd.png",
+        imageAlt: "GHD Infra",
+      },
+      {
+        title: "Healyos -Physiotherapist in Pune | Home Services & Clinic Treatments",
+        description:
+          "UI design for Healyos, a healthcare platform focused on making physiotherapy more accessible through home services and clinic treatments in Pune.",
+        ctaText: "Live view",
+        url: "https://www.healyos.com/",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/health.png",
+        imageAlt: "Healyos",
+      },
+      {
+        title: "Chandan Sharma - Portfolio Website UI/UX Design",
+        description:
+          "Chandan Sharma is a leading digital marketing strategist in India, known for building impactful online brands through a blend of creativity, strategy, and technology. He is also a published author with a personal collection of poetry.",
+        url: "https://sharmachandan.in/",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/chandan.png",
+        imageAlt: "Chandan Sharma - Portfolio Website UI/UX Design",
+      },
+      {
+        title: "Sancheti Orthopedic Hospital - UI/UX Design",
+        description:
+          "Sancheti is recognized as the best orthopaedic hospital in Western India. As a leading bone specialist hospital, we provide comprehensive care for all orthopaedic needs through our expert team of specialists.",
+        url: "https://sanchetihospital.org/",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/hos.png",
+        imageAlt: "Sancheti Orthopedic Hospital",
+      },
+      {
+        title: "Vaultify: Financial App Design",
+        description:
+          "Vaultify helps users track expenses, manage budgets, and visualize their financial goals with ease. Designed for both usability and aesthetic appeal, the interface balances functionality with a user-friendly design.",
+        url: "https://www.behance.net/gallery/224284721/Vaultify-Financial-App-Design",
+        ctaText: "Live view",
+        boxClass: "project-box project-box2",
+        imageSrc: "src/png/vaultify.png",
+        imageAlt: "Kaashth Kari Project",
+      },
+      {
+        title: "Case Study: MPokketApp",
+        description:
+          "This case study analyzes the interface design of the mPokket mobile app, a lending platform aimed at students and young professionals. It evaluates the app's target audience, usability, and key design challenges.",
+        url: "https://www.behance.net/gallery/224218905/Case-Study-MPokket-App",
+        ctaText: "Live view",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/mpokket.png",
+        imageAlt: "netflix clone website preview image",
+      },
+      {
+        title: "Case Study: Souled store App",
+        description:
+          "This project foucs on redesigning the UX, refining navigation, and optimizing user flows like course searches, all while maintaining the brand's identity and visual appeal.",
+        url: "https://www.behance.net/gallery/216495357/Case-Study-Souled-store-App",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/souled.png",
+        imageAlt: "fashion icon",
+      },
+      {
+        title: "UI UX: Dot & Key",
+        description:
+          "Dot & Key is a skincare brand that focuses on creating products that ar innovative, effective, and safe. Known for their unique formulations and high-quality ingredients.",
+        url: "https://www.behance.net/gallery/212568913/UI-Study-Redesign-of-Dot-Key-App",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/dotkey.png",
+        imageAlt: "dotkey",
+      },
+      {
+        title: "Food Line - Food Donation App",
+        description:
+          "An application that links food donors with organizations and individuals in need, streamlining the donation process and minimizing food waste.",
+        url: "https://www.behance.net/gallery/195531883/FOODLINE-FOOD-DONATION-APP",
+        ctaText: "View",
+        boxClass: "project-box project-box5",
+        imageSrc: "src/png/food.png",
+        imageAlt: "Food Donation APP",
+      },
+      {
+        title: "Kaashth Kari - Banaras Wood Carving",
+        description:
+          "Craft Research and Documentation seeks to facilitate students' comprehension of the diverse crafts and cultural practices of India while fostering empathy towards artisans.",
+        url: "https://www.behance.net/gallery/195738421/Craft-Research-Documentation-Banaras-Wood-Carving",
+        ctaText: "View",
+        boxClass: "project-box project-box2",
+        imageSrc: "src/png/kashthkari.png",
+        imageAlt: "KaashthKari Project",
+      },
+      {
+        title: "Aatank",
+        description:
+          "Aatank is the only terror you'll experience in the overwhelming surge of electrifying music, laughter, and an unforgettable new year's celebration",
+        url: "https://www.behance.net/gallery/212956687/BRANDING-AND-PROMOTION-AATANK",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/aatank.png",
+        imageAlt: "aatank",
+      },
+      {
+        title: "Branding & Promotion: Kaleido",
+        description:
+          "Kaleido is a hypothetical lifestyle brand that celebrates individuality and self expression through vibrant, and versatile products.",
+        url: "https://www.behance.net/gallery/212953211/Branding-and-Promotion-Kaleido",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/kaleido.png",
+        imageAlt: "kaleido",
+      },
+      {
+        title: "METROSPOTTER",
+        description:
+          "METROSPOTTER offers real-time updates on your current location, upcoming stations, and transfer points, ensuring that you never miss your stop.",
+        url: "https://www.behance.net/gallery/205169173/Case-Study-Delhi-Metro/modules/1164716079",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/metro.png",
+        imageAlt: "Metro",
+      },
+      {
+        title: "Case Study: FDDI Website",
+        description:
+          "This case study explores the user experience design process for the FDDI website, focusing on enhancing usability and accessibility.",
+        url: "https://www.behance.net/gallery/195920205/UX-Case-study-FDDI-website",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/fddi.png",
+        imageAlt: "FDDI",
+      },
+      {
+        title: "Fashion Styling: Fashion Icon Looks",
+        description:
+          "This project explores iconic looks from legendary figures in fashion, blending timeless elegance with contemporary flair to create bold, statement-making ensembles.",
+        url: "https://www.behance.net/gallery/214702325/Fashion-Styling-Fashion-Icon-Looks",
+        ctaText: "View",
+        boxClass: "project-box project-box3",
+        imageSrc: "src/png/fashion-icon.png",
+        imageAlt: "fashion icon",
+      },
+      {
+        title: "Fashion Styling: Editorial Shoot",
+        description:
+          "Designed and executed captivating fashion looks for editorial shoots, blending creativity with current trends to enhance brand identity.",
+        url: "https://www.behance.net/gallery/208087369/Fashion-Styling-Editorial-Shoot",
+        ctaText: "View",
+        boxClass: "project-box project-box4",
+        imageSrc: "src/png/fashion.png",
+        imageAlt: "qr generator website preview image",
+      },
+    ];
+
+    function createExperienceCard(exp) {
+      const wrapper = document.createElement("div");
+      wrapper.className = "project-box-wrapper";
+      wrapper.setAttribute("data-aos", "fade-up");
+      wrapper.innerHTML = `
+        <div class="project-box pb2 project-box5">
+          <div class="info-div info-ld">
+            <article class="ProjectHeading">${exp.company}</article>
+            <span class="roleC">${exp.role}</span>
+            <p class="ProjectDescription">
+              ${exp.description}
+            </p>
+            <div class="project-buttons">
+              <a href="${exp.link || "#"}" target="_blank" class="cta" aria-label="Experience duration link">
+                <span>${exp.duration}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+      return wrapper;
+    }
+
+    function createProjectCard(project) {
+      const wrapper = document.createElement("div");
+      wrapper.className = "project-box-wrapper";
+      wrapper.setAttribute("data-aos", "fade-up");
+      wrapper.innerHTML = `
+        <div class="${project.boxClass}">
+          <div class="info-div">
+            <article class="ProjectHeading">${project.title}</article>
+            <p class="ProjectDescription">
+              ${project.description}
+            </p>
+            <div class="project-buttons">
+              <a href="${project.url}" target="_blank" class="github-redirect" aria-label="Visit project on Behance">
+                <img src="src/png/behance.png" alt="behance" />
+              </a>
+              <a href="${project.url}" target="_blank" class="cta" aria-label="Open project">
+                <span>${project.ctaText}</span>
+                <svg viewBox="0 0 13 10" height="10px" width="15px">
+                  <path d="M1,5 L11,5"></path>
+                  <polyline points="8 1 12 5 8 9"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="image-div">
+            <img src="${project.imageSrc}" alt="${project.imageAlt}" />
+          </div>
+        </div>
+      `;
+      return wrapper;
+    }
+
+    (function renderDynamicSections() {
+      const experienceContainer = document.querySelector(
+        "#ex .project-boxes-div"
+      );
+      const projectsContainer = document.querySelector(
+        "#projects .project-boxes-div"
+      );
+
+      if (experienceContainer) {
+        experienceContainer.innerHTML = "";
+        experiencesData.forEach((exp) => {
+          experienceContainer.appendChild(createExperienceCard(exp));
+        });
+      }
+
+      if (projectsContainer) {
+        projectsContainer.innerHTML = "";
+        projectsData.forEach((project) => {
+          projectsContainer.appendChild(createProjectCard(project));
+        });
+      }
+    })();
+  </script>
+
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script>
     AOS.init();
