@@ -11,6 +11,42 @@
     return Array.prototype.slice.call((r || document).querySelectorAll(s));
   };
 
+  /* ------------------------------ theme toggle --------------------------- */
+  var themeBtn = $("#rd-theme");
+  var root = document.documentElement;
+  var themeMeta = $('meta[name="theme-color"]');
+  var paintTheme = function (t) {
+    root.setAttribute("data-theme", t);
+    if (themeMeta) themeMeta.setAttribute("content", t === "dark" ? "#11111b" : "#f6f4ee");
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
+      themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
+    }
+  };
+  paintTheme(root.getAttribute("data-theme") === "dark" ? "dark" : "light");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      try { localStorage.setItem("rd-theme", next); } catch (e) {}
+      if (document.startViewTransition && !reduce) {
+        var r = themeBtn.getBoundingClientRect();
+        var x = r.left + r.width / 2, y = r.top + r.height / 2;
+        var rad = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+        var vt = document.startViewTransition(function () { paintTheme(next); });
+        vt.ready.then(function () {
+          root.animate(
+            { clipPath: ["circle(0px at " + x + "px " + y + "px)", "circle(" + rad + "px at " + x + "px " + y + "px)"] },
+            { duration: 750, easing: "cubic-bezier(0.22, 1, 0.36, 1)", pseudoElement: "::view-transition-new(root)" }
+          );
+        }).catch(function () {});
+      } else {
+        root.classList.add("rd-theme-fade");
+        paintTheme(next);
+        setTimeout(function () { root.classList.remove("rd-theme-fade"); }, 600);
+      }
+    });
+  }
+
   /* ------------------------------ navbar -------------------------------- */
   var wrap = $(".rd-nav-wrap");
   var linksUl = $(".rd-links");
@@ -517,4 +553,97 @@
     top.addEventListener("click", function () {
       window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
     });
+  /* ------------------------------- palette ------------------------------- */
+  (function () {
+    var btn = $("#rd-pal"), pop = $("#rd-pop"), grid = $("#rd-swatches");
+    if (!btn || !pop || !grid || !window.rdApplyPalette) return;
+    var c1 = $("#rd-c1"), c2 = $("#rd-c2"), gBtn = $("#rd-grad");
+    var PRESETS = [
+      { n: "Lime Pop", a: "#d1e659", b: "#8b7cff", g: 0 },
+      { n: "Sunset", a: "#ff8a5b", b: "#ff4f9a", g: 1 },
+      { n: "Ocean", a: "#3dc8ff", b: "#5b6bff", g: 1 },
+      { n: "Berry", a: "#ff5fa2", b: "#a066ff", g: 1 },
+      { n: "Mint", a: "#3ddc97", b: "#19b5c4", g: 1 },
+      { n: "Tangerine", a: "#ffb020", b: "#ff5d3a", g: 1 },
+      { n: "Lilac", a: "#a995ff", b: "#ff9bd2", g: 1 },
+      { n: "Cobalt", a: "#4f6bff", b: "#00d1b2", g: 0 }
+    ];
+    var cur = { a: "#d1e659", b: "#8b7cff", g: 0 };
+    try {
+      var sv = JSON.parse(localStorage.getItem("rd-palette") || "null");
+      if (sv && sv.a && sv.b) cur = { a: sv.a, b: sv.b, g: sv.g ? 1 : 0 };
+    } catch (e) {}
+
+    PRESETS.forEach(function (p, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "rd-sw";
+      b.setAttribute("data-i", i);
+      b.innerHTML = "<i style=\"--s1:" + p.a + ";--s2:" + p.b + "\"></i>" + p.n;
+      grid.appendChild(b);
+    });
+    var sws = $$(".rd-sw", grid);
+
+    function sync(save) {
+      window.rdApplyPalette(cur);
+      c1.value = cur.a;
+      c2.value = cur.b;
+      gBtn.setAttribute("aria-pressed", cur.g ? "true" : "false");
+      sws.forEach(function (s, i) {
+        var p = PRESETS[i];
+        s.classList.toggle("is-on", p.a === cur.a && p.b === cur.b && !!p.g === !!cur.g);
+      });
+      if (save) { try { localStorage.setItem("rd-palette", JSON.stringify(cur)); } catch (e) {} }
+    }
+    sync(false);
+
+    sws.forEach(function (s, i) {
+      s.addEventListener("click", function () {
+        var p = PRESETS[i];
+        cur = { a: p.a, b: p.b, g: p.g };
+        sync(true);
+      });
+    });
+    c1.addEventListener("input", function () { cur.a = c1.value; sync(true); });
+    c2.addEventListener("input", function () { cur.b = c2.value; sync(true); });
+    gBtn.addEventListener("click", function () { cur.g = cur.g ? 0 : 1; sync(true); });
+    $("#rd-reset").addEventListener("click", function () {
+      cur = { a: PRESETS[0].a, b: PRESETS[0].b, g: PRESETS[0].g };
+      try { localStorage.removeItem("rd-palette"); } catch (e) {}
+      sync(false);
+    });
+    $("#rd-share").addEventListener("click", function () {
+      var u = new URL(location.href);
+      u.search = "";
+      u.hash = "";
+      u.searchParams.set("a", cur.a.slice(1));
+      u.searchParams.set("b", cur.b.slice(1));
+      u.searchParams.set("g", cur.g ? "1" : "0");
+      u.searchParams.set("theme", root.getAttribute("data-theme") === "dark" ? "dark" : "light");
+      var link = u.toString();
+      var done = function () { showToast("Link copied: your palette + theme are in it"); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(done, function () { window.prompt("Copy this link", link); });
+      } else {
+        window.prompt("Copy this link", link);
+      }
+    });
+
+    function setOpen(on) {
+      pop.classList.toggle("is-open", on);
+      pop.setAttribute("aria-hidden", on ? "false" : "true");
+      btn.setAttribute("aria-expanded", on ? "true" : "false");
+    }
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setOpen(!pop.classList.contains("is-open"));
+    });
+    document.addEventListener("click", function (e) {
+      if (pop.classList.contains("is-open") && !pop.contains(e.target) && !btn.contains(e.target)) setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && pop.classList.contains("is-open")) { setOpen(false); btn.focus(); }
+    });
+  })();
+
 })();
