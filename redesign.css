@@ -1382,3 +1382,25 @@ body.rd-lock {
 .rd-scene [fill="#e9f58a"] { fill: color-mix(in srgb, var(--rd-a) 55%, #ffffff); }
 .rd-scene [fill="#12130a"] { fill: var(--rd-on-a); }
 .rd-scene [stroke="#12130a"] { stroke: var(--rd-on-a); }
+
+/* ============================== scrollbar ============================== */
+/* legacy style.css paints a neon green thumb; follow the brand palette instead */
+:root {
+  scrollbar-color: color-mix(in srgb, var(--rd-a2) 55%, transparent) var(--rd-bg);
+  scrollbar-width: thin;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--rd-bg);
+}
+::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--rd-a2) 55%, transparent);
+  border-radius: 99px;
+  border: 2px solid var(--rd-bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--rd-a2);
+}
