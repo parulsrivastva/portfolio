@@ -219,50 +219,6 @@
   ],
   "projects": [
     {
-      "title": "Trimacare Pregnancy Supplement - Trimester-Wise Nutrition for Moms",
-      "description": "UI design for Trimacare™, a trimester-wise prenatal supplement range with 20+ nutrients, backed by WHO and ICMR guidelines and recommended by leading gynaecologists in India.",
-      "url": "https://pluspluslifesciences.com/pages/trimacare",
-      "platform": "Website",
-      "image": "src/png/trimacare.png",
-      "imageAlt": "Trimacare Pregnancy Supplement - Trimester-Wise Nutrition for Moms",
-      "brand": "Trimacare",
-      "category": "Healthcare",
-      "accentColor": "#F2799A"
-    },
-    {
-      "title": "Prenatal Vitamins - Pregnancy Multivitamin Supplement for Indian Women",
-      "description": "UI design for the Plus Plus Life Sciences storefront, presenting Trimacare™ trimester-specific prenatal vitamins with Iron, Calcium, DHA and Folic Acid, trusted by Indian doctors.",
-      "url": "https://pluspluslifesciences.com/",
-      "platform": "Website",
-      "image": "src/png/trimacare-home.png",
-      "imageAlt": "Prenatal Vitamins - Pregnancy Multivitamin Supplement for Indian Women",
-      "brand": "Plus Plus Life Sciences",
-      "category": "Healthcare",
-      "accentColor": "#5B6CFF"
-    },
-    {
-      "title": "PreKonceve™ DOR - Fertility Supplement for Low AMH & Diminished Ovarian Reserve",
-      "description": "UI design for the PreKonceve™ DOR product page, a fertility supplement created for women with low AMH and diminished ovarian reserve.",
-      "url": "https://pluspluslifesciences.com/products/prekonceve-for-dor",
-      "platform": "Website",
-      "image": "src/png/prekonceve-dor.png",
-      "imageAlt": "PreKonceve™ DOR - Fertility Supplement for Low AMH & Diminished Ovarian Reserve",
-      "brand": "PreKonceve DOR",
-      "category": "Healthcare",
-      "accentColor": "#E0527A"
-    },
-    {
-      "title": "PreKonceve™ PCOS - PCOS Fertility Supplement for Women",
-      "description": "UI design for the PreKonceve™ PCOS product page, a scientifically formulated supplement supporting hormonal balance, ovulation, egg quality and preconception nutrition.",
-      "url": "https://pluspluslifesciences.com/products/prekonceve-for-pcos",
-      "platform": "Website",
-      "image": "src/png/prekonceve-pcos.png",
-      "imageAlt": "PreKonceve™ PCOS - PCOS Fertility Supplement for Women",
-      "brand": "PreKonceve PCOS",
-      "category": "Healthcare",
-      "accentColor": "#E8456B"
-    },
-    {
       "title": "Kohinoor Indian Dark Rum - UI/UX Design",
       "description": "Kohinoor Indian Dark Rum is a premium dark rum brand that is known for its unique flavor and quality. This project is a UI/UX design for the brand's website.",
       "url": "https://kohinoorindianrum.com/",
@@ -474,6 +430,6 @@
   ],
   "stats": {
     "experienceCount": 9,
-    "projectCount": 23
+    "projectCount": 19
   }
 }
