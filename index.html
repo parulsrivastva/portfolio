@@ -45,970 +45,471 @@
   <title>Parul Kumari | Portfolio</title>
   <link rel="icon" type="image/x-icon" href="src/png/main-favicon.png" />
   <!-- aos cdn -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   <!-- stylesheet -->
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="redesign.css" />
+  <link rel="stylesheet" href="redesign-sections.css" />
   <!-- google fonts-->
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Passions+Conflict&family=Orbitron&family=Fira+Code&family=Six+Caps" />
 
 <body class="body">
-  <audio loop="" id="audioPlayer" style="display: none">
-    <source src="src/mp3/preloader.mp3" type="audio/mp3" />
-  </audio>
-  <div id="preloader"></div>
   <noscript>Allow Javascript</noscript>
+  <a class="rd-skip" href="#home">Skip to content</a>
 
-  <header>
-    <div class="cursor-inner" id="cursor-inner"></div>
-    <div class="cursor-outer" id="cursor-outer"></div>
-
-    <div class="navbar" id="navbar">
-      <div class="hey">Hey!</div>
-      <div class="logo" tabindex="0" aria-label="Parul Kumari logo">
-        <div class="logo-top">
-          <img src="src/png/nav-avatar.png" alt="animation-head" id="nav-avatar"/>
-        </div>
+  <!-- ============ NAVBAR ============ -->
+  <div class="rd-nav-wrap" role="banner">
+    <nav class="rd-nav" aria-label="Primary">
+      <a class="rd-brand" href="#home" aria-label="Parul Kumari, back to top">
+        <img src="src/png/nav-avatar.png" alt="" width="38" height="38" />
+        <span>Parul Kumari</span>
+      </a>
+      <ul class="rd-links">
+        <li class="rd-pill" aria-hidden="true"></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#ex">Experience</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="rd-nav-actions">
+        <!-- Sound: change data-src to use a different track (any mp3 in src/mp3/) -->
+        <button class="rd-sound" id="rd-sound" type="button" aria-pressed="false" aria-label="Play background music" title="Background music" data-src="src/mp3/preloader.mp3" data-volume="0.35">
+          <svg class="rd-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+          <span class="rd-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </button>
+        <a class="rd-btn rd-btn--ghost rd-btn--sm" href="src/pdf/resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="rd-btn rd-btn--primary rd-btn--sm" href="mailto:parul.kumari@nift.ac.in?subject=Let%27s%20work%20together" data-magnetic="0.25">Hire me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
+        <button class="rd-burger" aria-label="Open menu" aria-expanded="false" aria-controls="rd-sheet"><span></span><span></span></button>
       </div>
-      <div class="navbar-tabs" id="navbar-tabs">
-        <ul class="navbar-tabs-ul">
-          <li class="home activeThistab" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="100">
-            <a href="#home" tabindex="0" aria-label="Home menu button">
-              Home
-            </a>
-          </li>
+    </nav>
+  </div>
 
-          <li class="about" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="300">
-            <a href="#about" aria-label="about menu button">
-              AboutMe
-            </a>
-          </li>
-
-          <li class="skills" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="500">
-            <a href="#skills" aria-label="skills menu button">
-              Skills
-            </a>
-          </li>
-          <li class="skills" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="500">
-            <a href="#ex" aria-label="skills menu button">
-              Experience
-            </a>
-          </li>
-
-          <li class="projects" class="navbar-tabs-li" data-aos="fade-down" data-aos-delay="700">
-            <a href="#projects" aria-label="projects menu button">
-              Projects
-            </a>
-          </li>
-        </ul>
-      </div>
-      <!-- navbar tabs ends -->
+  <div class="rd-sheet" id="rd-sheet" aria-hidden="true">
+    <ul>
+      <li><a href="#projects"><small>01</small>Work</a></li>
+      <li><a href="#services"><small>02</small>Services</a></li>
+      <li><a href="#ex"><small>03</small>Experience</a></li>
+      <li><a href="#about"><small>04</small>About</a></li>
+    </ul>
+    <div class="rd-sheet-cta">
+      <a class="rd-btn rd-btn--primary" href="mailto:parul.kumari@nift.ac.in?subject=Let%27s%20work%20together">Hire me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
+      <a class="rd-btn rd-btn--ghost" href="src/pdf/resume.pdf" target="_blank" rel="noopener">Resume</a>
     </div>
-  </header>
-  <!-- header ends here -->
+  </div>
 
   <main>
-    <!-- hamburger -->
-    <div class="hamburger" id="hamburger" data-aos="fade">
-      <div class="hamburgerbase">
-        <button id="hamburger-button" onclick="hamburgerMenu()" tabindex="0" aria-label="Menu Button">
-          <span class="burger-bar" id="burger-bar1"></span>
-          <span class="burger-bar" id="burger-bar2"></span>
-          <span class="burger-bar" id="burger-bar3"></span>
-        </button>
-      </div>
-    </div>
-    <!-- hamburger -->
-    <div class="mobiletogglemenu" id="mobiletogglemenu">
-      <ul class="mobile-navbar-tabs-ul" id="mobile-ul">
-        <li id="home-mobile-tab" class="mobile-navbar-tabs-li home activeThismobiletab" onclick="hidemenubyli()">
-          <a href="#home" tabindex="0" aria-label="Home menu button">
-            Home
-          </a>
-        </li>
+    <!-- ============ HERO ============ -->
+    <section class="rd-hero" id="home" aria-labelledby="rd-h1">
+      <div class="rd-hero-inner">
+        <div class="rd-copy">
+          <p class="rd-status"><span class="rd-dot" aria-hidden="true"></span>Open to full-time roles &amp; freelance projects</p>
 
-        <li id="aboutme-mobile-tab" class="mobile-navbar-tabs-li about" onclick="hidemenubyli()">
-          <a href="#about" tabindex="0" aria-label="about menu button">
-            AboutMe
-          </a>
-        </li>
-        <li id="skills-mobile-tab" class="mobile-navbar-tabs-li skills" onclick="hidemenubyli()">
-          <a href="#skills" tabindex="0" aria-label="skills menu button">
-            Skills
-          </a>
-        </li>
-        <li id="skills-mobile-tab" class="mobile-navbar-tabs-li skills" onclick="hidemenubyli()">
-          <a href="#ex" tabindex="0" aria-label="skills menu button">
-            Experience
-          </a>
-        </li>
-        <li id="projects-mobile-tab" class="mobile-navbar-tabs-li projects" onclick="hidemenubyli()">
-          <a href="#projects" tabindex="0" aria-label="projects menu button">
-            Projects
-          </a>
-        </li>
-      </ul>
-    </div>
-    <!-- mobile toggle menu ends -->
+          <h1 class="rd-title" id="rd-h1">
+            <span class="rd-line"><span>Hi, I&rsquo;m Parul <span class="rd-wave" aria-hidden="true">&#128075;</span></span></span>
+            <span class="rd-line"><span>I design things</span></span>
+            <span class="rd-line"><span>people <em>enjoy<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 C 40 2, 90 2, 130 6 S 185 9, 198 4"/></svg></em> using.</span></span>
+          </h1>
 
-    <section class="landing-page-container" id="home">
-      <div class="blob"></div>
+          <p class="rd-lede">
+            <b>UI/UX and graphic designer</b> at Imarti Media, turning messy ideas into clear, polished interfaces. Go on, click around the desk.
+          </p>
 
-      <div class="text-content">
-        <article id="hello-friend" data-aos="fade-up" data-aos-delay="0">
-          <p class="jello">H</p>
-          <p class="jello">e</p>
-          <p class="jello">l</p>
-          <p class="jello">l</p>
-          <p class="jello">o</p>
-          &nbsp;
-          <p class="jello">t</p>
-          <p class="jello">h</p>
-          <p class="jello">e</p>
-          <p class="jello">r</p>
-          <p class="jello">e</p>
-          <p class="jello">👋🏻</p>
-          &nbsp;
-          <p class="jello">I</p>
-          <p class="jello">'</p>
-          <p class="jello">m</p>
-        </article>
-        <article id="name" data-aos="fade-up" data-aos-delay="200">
-          <p class="jello">P</p>
-          <p class="jello">a</p>
-          <p class="jello">r</p>
-          <p class="jello">u</p>
-          <p class="jello">l</p>
-          &nbsp;
-          <p class="jello">K</p>
-          <p class="jello">u</p>
-          <p class="jello">m</p>
-          <p class="jello">a</p>
-          <p class="jello">r</p>
-          <p class="jello">i</p>
-        </article>
-
-        <article id="work" data-aos="fade-up" data-aos-delay="400">
-          <div>
-            <p class="jello">U</p>
-            <p class="jello">I</p>
+          <div class="rd-cta">
+            <a class="rd-btn rd-btn--primary rd-btn--down" href="#projects" data-magnetic="0.2">View selected work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+            <a class="rd-btn rd-btn--ghost" href="mailto:parul.kumari@nift.ac.in?subject=Project%20enquiry" data-magnetic="0.2">Hire me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
           </div>
-          <div>
-            <p class="jello">U</p>
-            <p class="jello">X</p>
-          </div>
-          <div>
-            <p class="jello">&</p>
-          </div>
-          <div>
-            <p class="jello">G</p>
-            <p class="jello">r</p>
-            <p class="jello">a</p>
-            <p class="jello">p</p>
-            <p class="jello">h</p>
-            <p class="jello">i</p>
-            <p class="jello">c</p>
-          </div>
-          <div>
-            <p class="jello">D</p>
-            <p class="jello">e</p>
-            <p class="jello">s</p>
-            <p class="jello">i</p>
-            <p class="jello">g</p>
-            <p class="jello">n</p>
-            <p class="jello">e</p>
-            <p class="jello">r</p>
-          </div>
-        </article>
-        <p id="info-para" data-aos="fade-up" data-aos-delay="600">
-          Innovative UI/UX and Graphic Designer with a Passion for Digital Concept Arts and Frontend Web Design. I Enjoy Crafting Delightful and Intuitive User Interfaces, Working Collaboratively, and Bringing Ideas to Life.<br />
-          <br />
-          I Prioritize Simple Content Structure, Elegant Design Patterns, and Engaging User Interactions.
-        </p>
-        <div class="contact-btn-div" data-aos="fade-up" data-aos-delay="800">
-          <a href="mailto:parul.kumari@nift.ac.in" tabindex="-1">
-            <button class="letsTalkBtn">
-              <p class="letsTalkBtn-text">Let's Talk!</p>
-              <span class="letsTalkBtn-BG"></span>
-            </button></a>
-          <div class="setting-container" id="setting-container">
-            <input type="checkbox" id="switchforsetting" onclick="settingtoggle()" />
-
-            <label for="switchforsetting" class="needtobeinvert" id="labelforsetting" tabindex="0"
-              aria-label="settings for sound and appearance"></label>
-
-            <div class="visualmodetogglebuttoncontainer" id="visualmodetogglebuttoncontainer">
-              <input type="checkbox" id="switchforvisualmode" onclick="visualmode()" />
-              <label for="switchforvisualmode" id="labelforvisualmode" tabindex="0"
-                aria-label="switch appearance"></label>
-            </div>
-
-            <div class="soundtogglebuttoncontainer" id="soundtogglebuttoncontainer">
-              <input type="checkbox" id="switchforsound" onclick="playpause()" />
-              <label for="switchforsound" id="labelforsound" tabindex="0" aria-label="switch sound"
-                class="needtobeinvert"></label>
-            </div>
-          </div>
-          <!-- setting div ends -->
         </div>
-        <!-- contact-btn-div -->
+
+        <div class="rd-scene-wrap">
+          <svg class="rd-scene" id="rd-scene" viewBox="0 0 720 540" role="group" aria-label="An illustrated desk. Each object is interactive.">
+          <defs>
+            <radialGradient id="rd-wallglow" cx="0.2" cy="0.55" r="0.6">
+              <stop offset="0" stop-color="#d1e659" stop-opacity="0.22"/>
+              <stop offset="1" stop-color="#d1e659" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="rd-cone" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff3a8" stop-opacity="0.5"/>
+              <stop offset="1" stop-color="#d1e659" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="rd-fclip"><rect x="480" y="80" width="100" height="130" rx="3"/></clipPath>
+            <clipPath id="rd-sclip"><rect x="0" y="0" width="248" height="148" rx="6"/></clipPath>
+          </defs>
+
+          <!-- wall light from the lamp -->
+          <rect class="rd-wallglow" x="0" y="140" width="420" height="320" fill="url(#rd-wallglow)"/>
+
+          <!-- speaker on a shelf: background music (same as the navbar button) -->
+          <g class="rd-obj rd-speaker" id="rd-speaker" role="button" tabindex="0" aria-pressed="false" data-hint="Play some music" aria-label="Speaker: toggle background music" style="--ox:90px;--oy:198px">
+            <rect class="rd-hit" x="10" y="52" width="158" height="156" rx="14"/>
+            <g class="rd-notes" fill="none" stroke="#d1e659" stroke-width="2.4" stroke-linecap="round">
+              <g class="rd-nf rd-nf--a"><circle cx="0" cy="0" r="4.2" fill="#d1e659" stroke="none"/><path d="M4.2 0 V-15 q7 2 7 9"/></g>
+              <g class="rd-nf rd-nf--b"><circle cx="0" cy="0" r="3.6" fill="#d1e659" stroke="none"/><path d="M3.6 0 V-13 q6 2 6 8"/></g>
+            </g>
+            <rect x="22" y="190" width="136" height="8" rx="3" fill="#3d3d5a"/>
+            <path d="M42 198 V212 M138 198 V212" stroke="#3d3d5a" stroke-width="4" stroke-linecap="round"/>
+            <path d="M54 122 L44 96" stroke="#8a8ab4" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="44" cy="95" r="3" fill="#8a8ab4"/>
+            <rect x="34" y="120" width="112" height="70" rx="12" fill="#f4f1ea"/>
+            <g class="rd-cone-l"><circle cx="64" cy="159" r="22" fill="#1d1d2c"/><circle cx="64" cy="159" r="14" fill="#2b2b40"/><circle cx="64" cy="159" r="5" fill="#d1e659"/></g>
+            <g class="rd-cone-r"><circle cx="116" cy="159" r="22" fill="#1d1d2c"/><circle cx="116" cy="159" r="14" fill="#2b2b40"/><circle cx="116" cy="159" r="5" fill="#d1e659"/></g>
+            <rect x="78" y="130" width="24" height="7" rx="3.5" fill="#d1e659"/>
+            <circle cx="90" cy="162" r="4" fill="#8a8ab4"/>
+          </g>
+
+          <!-- headphones on a hook: resume -->
+          <a class="rd-obj rd-obj--hang" href="src/pdf/resume.pdf" target="_blank" rel="noopener" data-hint="Download my resume" aria-label="Headphones: download my resume" style="--ox:250px;--oy:84px">
+            <rect class="rd-hit" x="190" y="66" width="120" height="132" rx="14"/>
+            <circle cx="250" cy="84" r="4" fill="#6a6a92"/>
+            <path d="M250 86 V104" stroke="#6a6a92" stroke-width="3"/>
+            <path d="M214 156 C214 98 286 98 286 156" fill="none" stroke="#f4f1ea" stroke-width="9" stroke-linecap="round"/>
+            <rect x="203" y="146" width="24" height="44" rx="11" fill="#d1e659"/>
+            <rect x="273" y="146" width="24" height="44" rx="11" fill="#d1e659"/>
+            <rect x="199" y="152" width="9" height="32" rx="4.5" fill="#2b2b40"/>
+            <rect x="292" y="152" width="9" height="32" rx="4.5" fill="#2b2b40"/>
+          </a>
+
+          <!-- sticky note (decor) -->
+          <g class="rd-note" data-hint="That&rsquo;s me. Open to work" style="--ox:378px;--oy:84px">
+            <rect x="330" y="86" width="96" height="92" rx="3" fill="#e9f58a" transform="rotate(4 378 132)"/>
+            <g transform="rotate(4 378 132)">
+              <circle cx="378" cy="90" r="5" fill="#ff6b6b"/>
+              <text x="378" y="128" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="26" fill="#12130a">Open to</text>
+              <text x="378" y="156" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="26" fill="#12130a">work &#10003;</text>
+            </g>
+          </g>
+
+          <!-- photo frame: about -->
+          <a class="rd-obj rd-obj--hang" href="#about" data-hint="Read about me" aria-label="Photo frame: about me" style="--ox:530px;--oy:62px">
+            <rect class="rd-hit" x="456" y="46" width="148" height="188" rx="14"/>
+            <circle cx="530" cy="62" r="4" fill="#6a6a92"/>
+            <path d="M530 64 L486 78 M530 64 L574 78" stroke="#6a6a92" stroke-width="1.5"/>
+            <rect x="470" y="70" width="120" height="150" rx="8" fill="#1a1a28" stroke="#5a5a7c" stroke-width="5"/>
+            <rect x="480" y="80" width="100" height="130" rx="3" fill="#2a2a44"/>
+            <image href="src/png/parul.jpg" x="480" y="80" width="100" height="130" preserveAspectRatio="xMidYMid slice" clip-path="url(#rd-fclip)"/>
+          </a>
+
+          <!-- desk -->
+          <rect x="70" y="452" width="16" height="88" fill="#232336"/>
+          <rect x="634" y="452" width="16" height="88" fill="#232336"/>
+          <rect x="10" y="430" width="700" height="24" rx="9" fill="#2b2b40"/>
+          <rect x="10" y="430" width="700" height="6" rx="3" fill="#3d3d5a"/>
+
+          <!-- plant: water it -->
+          <g class="rd-obj rd-plant" role="button" tabindex="0" data-hint="Water the plant" aria-label="Plant: click to water it" style="--ox:670px;--oy:398px">
+            <rect class="rd-hit" x="618" y="296" width="104" height="134" rx="14"/>
+            <g class="rd-leaves">
+              <ellipse cx="670" cy="352" rx="12" ry="42" fill="#3ea374"/>
+              <ellipse cx="670" cy="356" rx="11" ry="38" fill="#5fbf8a" transform="rotate(-30 670 398)"/>
+              <ellipse cx="670" cy="356" rx="11" ry="38" fill="#4caf7e" transform="rotate(30 670 398)"/>
+              <ellipse cx="670" cy="362" rx="9" ry="30" fill="#6ccf9a" transform="rotate(-58 670 398)"/>
+              <ellipse cx="670" cy="362" rx="9" ry="30" fill="#3ea374" transform="rotate(58 670 398)"/>
+            </g>
+            <path d="M640 430 L649 396 H691 L700 430 Z" fill="#c4623f"/>
+            <rect x="644" y="392" width="52" height="9" rx="3" fill="#d9744f"/>
+          </g>
+
+          <!-- coffee mug: hire me -->
+          <a class="rd-obj rd-mug" href="mailto:parul.kumari@nift.ac.in?subject=Let%27s%20work%20together" data-hint="Hire me, over a coffee" aria-label="Coffee mug: email me about a project" style="--ox:548px;--oy:430px">
+            <rect class="rd-hit" x="496" y="318" width="120" height="114" rx="14"/>
+            <g class="rd-steam" fill="none" stroke="#f4f1ea" stroke-width="3" stroke-linecap="round">
+              <path d="M534 366 q-9 -12 0 -22 q9 -10 0 -22"/>
+              <path d="M548 362 q-9 -12 0 -22 q9 -10 0 -22"/>
+              <path d="M562 366 q-9 -12 0 -22 q9 -10 0 -22"/>
+            </g>
+            <ellipse cx="548" cy="428" rx="40" ry="5" fill="#3d3d5a"/>
+            <path d="M574 386 q24 0 24 17 q0 17 -24 17" fill="none" stroke="#f4f1ea" stroke-width="7" stroke-linecap="round"/>
+            <rect x="522" y="376" width="52" height="52" rx="9" fill="#f4f1ea"/>
+            <rect x="522" y="398" width="52" height="9" fill="#d1e659"/>
+            <ellipse cx="548" cy="377" rx="26" ry="5" fill="#6b3f2a"/>
+          </a>
+
+          <!-- lamp: toggle -->
+          <g class="rd-obj rd-lamp" id="rd-lamp" role="button" tabindex="0" aria-pressed="true" data-hint="Turn the lamp off" aria-label="Lamp: toggle the room light" style="--ox:84px;--oy:430px">
+            <rect class="rd-hit" x="28" y="226" width="196" height="206" rx="14"/>
+            <polygon class="rd-cone" points="118,300 146,300 250,430 28,430" fill="url(#rd-cone)"/>
+            <ellipse cx="84" cy="428" rx="40" ry="7" fill="#3d3d5a"/>
+            <path d="M84 424 V332 L130 264" fill="none" stroke="#6a6a92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="84" cy="332" r="7" fill="#8a8ab4"/>
+            <circle cx="130" cy="264" r="7" fill="#8a8ab4"/>
+            <g transform="rotate(14 130 264)">
+              <path d="M121 254 H139 L166 296 H94 Z" fill="#d1e659"/>
+              <circle class="rd-bulb" cx="130" cy="298" r="9" fill="#fff6bf"/>
+            </g>
+          </g>
+
+          <!-- darkness when the lamp is off -->
+          <rect class="rd-shade" x="0" y="0" width="720" height="540" fill="#06060b"/>
+
+          <!-- laptop: work -->
+          <a class="rd-obj rd-laptop" href="#projects" data-hint="See my work" aria-label="Laptop: see my work" style="--ox:335px;--oy:430px">
+            <rect class="rd-hit" x="156" y="226" width="368" height="206" rx="14"/>
+            <rect x="200" y="240" width="270" height="170" rx="13" fill="#1a1a28" stroke="#4a4a68" stroke-width="3"/>
+            <g transform="translate(211 251)">
+              <rect class="rd-screen" width="248" height="148" rx="6" fill="#11111b"/>
+              <g clip-path="url(#rd-sclip)">
+                <rect x="10" y="9" width="228" height="10" rx="5" fill="#232338"/>
+                <circle cx="18" cy="14" r="3.5" fill="#d1e659"/>
+                <rect x="166" y="12" width="18" height="4" rx="2" fill="#3a3a52"/>
+                <rect x="190" y="12" width="18" height="4" rx="2" fill="#3a3a52"/>
+                <rect x="214" y="12" width="16" height="4" rx="2" fill="#3a3a52"/>
+                <rect x="10" y="32" width="130" height="14" rx="4" fill="#f4f1ea"/>
+                <rect x="10" y="52" width="100" height="14" rx="4" fill="#d1e659"/>
+                <rect x="10" y="74" width="118" height="5" rx="2.5" fill="#3a3a52"/>
+                <rect x="10" y="84" width="86" height="5" rx="2.5" fill="#3a3a52"/>
+                <rect class="rd-btn-pulse" x="10" y="100" width="54" height="16" rx="8" fill="#d1e659"/>
+                <rect x="156" y="32" width="82" height="84" rx="8" fill="#2a2a44"/>
+                <circle class="rd-orb" cx="197" cy="74" r="18" fill="#d1e659"/>
+                <rect x="10" y="124" width="70" height="18" rx="5" fill="#1f1f33" stroke="#2f2f4a"/>
+                <rect x="89" y="124" width="70" height="18" rx="5" fill="#1f1f33" stroke="#2f2f4a"/>
+                <rect x="168" y="124" width="70" height="18" rx="5" fill="#1f1f33" stroke="#2f2f4a"/>
+              </g>
+            </g>
+            <path d="M180 410 H490 L506 430 H164 Z" fill="#43435f"/>
+            <rect x="302" y="410" width="66" height="6" rx="3" fill="#2b2b40"/>
+          </a>
+
+          <!-- a designer cursor wandering about -->
+          <g class="rd-fcursor" aria-hidden="true">
+            <path d="M0 0 L0 17 L4.6 12.6 L8 20 L11 18.7 L7.7 11.4 L14 11 Z" fill="#d1e659" stroke="#12130a" stroke-width="1.2" stroke-linejoin="round"/>
+            <rect x="14" y="16" width="44" height="19" rx="9.5" fill="#d1e659"/>
+            <text x="36" y="29.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="11" fill="#12130a">Parul</text>
+          </g>
+        </svg>
+          <p class="rd-hint" id="rd-hint" aria-live="polite" data-default="Psst... everything on this desk is clickable.">Psst... everything on this desk is clickable.</p>
+        </div>
       </div>
-     
     </section>
     <!-- landing page ends here -->
-    <section class="about-section-container" id="about" data-aos="fade-up">
-      <div class="about-section">
-        <div class="section-heading">
-          <h2 class="section-heading-article" tabindex="0" aria-label="About me heading">
-            About Me
-          </h2>
-          <p class="sectionHeadingP"></p>
-        </div>
 
-        <div class="info-dp-section">
-          <div class="about-info">
-            <p tabindex="0">
-              Hi! My name is Parul Kumari. I'm a UI/UX designer and digital visual artist. I love creating things that exist on the internet. With a passion for detail and creativity, I specialize in crafting user-centered designs that deliver impactful visual solutions. 
-            </p>
-            <br />
-            <p tabindex="0">
-              I’m currently working on some exciting projects and have previously had the opportunity to collaborate with Design Koktail, Simmi Foundation, and Bharat Tex, where I took on a variety of roles, from graphic design to video editing and visual merchandising.
-            </p>
-            <br />
-            <p tabindex="0">
-              Currently, I’m pursuing a Bachelor of Design (B.Des) from <span style="color: #d1e659; font-weight: bold"> National Institute of Fashion Technology</span> , where I am further developing my skills. I enjoy collaborating with teams and working independently, always striving to push the boundaries of design.
-            </p>
-             <!-- Resume button -->
-      <button class="resume-btn" id="resume-btn" onclick="openURL()">
-        <div class="sign">
-          <svg viewBox="0 0 640 512">
-            <path
-              d="M144 480C64.5 480 0 415.5 0 336c0-62.8 40.2-116.2 96.2-135.9c-.1-2.7-.2-5.4-.2-8.1c0-88.4 71.6-160 160-160c59.3 0 111 32.2 138.7 80.2C409.9 102 428.3 96 448 96c53 0 96 43 96 96c0 12.2-2.3 23.8-6.4 34.6C596 238.4 640 290.1 640 352c0 70.7-57.3 128-128 128H144zm79-167l80 80c9.4 9.4 24.6 9.4 33.9 0l80-80c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-39 39V184c0-13.3-10.7-24-24-24s-24 10.7-24 24V318.1l-39-39c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9z" />
-          </svg>
-        </div>
-
-        <div class="text">Resume</div>
-      </button>
+    <!-- ============ WORK ============ -->
+    <section class="rd-section" id="projects" aria-labelledby="rd-work-h">
+      <div class="rd-wrap">
+        <div class="rd-head rd-reveal">
+          <div>
+            <p class="rd-eyebrow"><b>01</b> Work</p>
+            <h2 class="rd-h2" id="rd-work-h">Selected <em>work</em></h2>
           </div>
-
-          <div class="dp" data-aos="fade-up">
-            <img src="src/png/parul.jpg" alt="Parul Kumari" tabindex="0" aria-label="image of vinod" />
-          </div>
+          <p class="rd-sub">Live websites and in-depth case studies across healthcare, tech, finance, lifestyle and brand design. Open any card to see the real thing.</p>
         </div>
-      </div>
-    </section>
-    <!-- about section ends  -->
-
-    <section class="skills-section-container" id="skills">
-      <div class="skills-section">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="skills heading">
-            Skills
-          </h2>
-          <p class="sectionHeadingP"></p>
-        </div>
-
-        <div class="frontend-dev-section">
-          <!-- <h3 class="frontend-dev-heading" data-aos="fade-up" tabindex="0"
-            aria-label="As a frontend a developer these are the skills i have">
-            Tech Stack
-          </h3> -->
-          <ul class="tech-stack-wrapper">
-            
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/figmalogo.png" alt="figma skill" class="tech-stack-logo" />
-              <span class="tooltip">FIGMA</span>
-            </li>
-            <!-- <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/pslogo.png" alt="photoshop skill" class="tech-stack-logo" />
-              <span class="tooltip">ADOBE PS</span>
-            </li> -->
-
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/ailogo.png" alt="adobe illustrator skill" class="tech-stack-logo" />
-              <span class="tooltip">ADOBE AI</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/xd.png" alt="Html skill" class="tech-stack-logo" />
-              <span class="tooltip">Adobe XD</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/ae.png" alt="canva skill" class="tech-stack-logo" />
-              <span class="tooltip">Adobe AE</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/pr.png" alt="canva skill" class="tech-stack-logo" />
-              <span class="tooltip">Premiere Pro</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/ld.png" alt="canva skill" class="tech-stack-logo" />
-              <span class="tooltip">Adobe InDesign</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/cad.png" alt="canva skill" class="tech-stack-logo" />
-              <span class="tooltip">Autocad</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/m.png" alt="canva skill" class="tech-stack-logo" />
-              <span class="tooltip">Autodesk Maya</span>
-            </li>
-          </ul>
+        <div class="rd-filters rd-reveal" id="rd-filters" role="group" aria-label="Filter projects"></div>
+        <div class="rd-grid" id="rd-work-grid"></div>
+        <div class="rd-work-foot rd-reveal">
+          <a class="rd-btn rd-btn--ghost" href="https://www.behance.net/parulcreation" target="_blank" rel="noopener">See everything on Behance <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
         </div>
       </div>
     </section>
 
-
-    <!-- Experience section ends -->
-    <section class="projects-section-container" id="ex">
-      <div class="projects-section-div">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="My projects starts from here">
-            Experience
-          </h2>
-          <p class="sectionHeadingP"></p>
+    <!-- ============ SERVICES ============ -->
+    <section class="rd-section rd-section--alt" id="services" aria-labelledby="rd-svc-h">
+      <div class="rd-wrap">
+        <div class="rd-head rd-reveal">
+          <div>
+            <p class="rd-eyebrow"><b>02</b> Services</p>
+            <h2 class="rd-h2" id="rd-svc-h">How I can <em>help</em> your business</h2>
+          </div>
+          <p class="rd-sub">Working with a startup, an agency or a growing brand? Here is where I add the most value, from first sketch to developer handoff.</p>
         </div>
-        <div class="project-boxes-div">
-           <!-- 1 -->
-           <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
 
-                <article class="ProjectHeading">Buffalo Soldiers</article>
-                <span class="roleC">UI/UX Designer</span>
-                <p class="ProjectDescription">
-                  I work as a UI/UX Designer, focused on crafting user-centered digital experiences that are both visually appealing and highly functional. My role involves understanding user needs, translating them into intuitive interfaces, and collaborating closely with developers and product teams to deliver seamless designs. I specialize in creating wireframes, interactive prototypes, and polished UI designs while ensuring accessibility and responsiveness across platforms. My goal is to blend creativity with usability, making products simple, engaging, and impactful for end users.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta" aria-label="Visit Pexelicons Live">
-                    <span>Duration: July 2025 - Present</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
-               
-                <article class="ProjectHeading">Mr Button</article>
-                <span class="roleC">UI  UX  Designer Intern</span>
-                <p class="ProjectDescription">
-                  Contributed to the website redesign of MR Button, designed the website for their sister brand Monteil, and created graphics for their upcoming t-shirt collections. Also developed banners and social media posts to support their digital marketing campaigns.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: Jan 2025 - April 2025</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-         
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
+        <div class="rd-services rd-reveal">
+          <article class="rd-svc">
+            <span class="rd-svc-num">01</span>
+            <div class="rd-svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M8 21h8M12 18v3"/></svg></div>
+            <h3>Website UI/UX</h3>
+            <p>Clear, conversion-minded websites and landing pages that feel premium on every screen size.</p>
+            <ul><li>Wireframes</li><li>Responsive UI</li><li>Product pages</li></ul>
+          </article>
+          <article class="rd-svc">
+            <span class="rd-svc-num">02</span>
+            <div class="rd-svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+            <h3>Mobile app design</h3>
+            <p>Intuitive app flows, navigation and interfaces, shaped by user research and real usability thinking.</p>
+            <ul><li>User flows</li><li>App UI</li><li>Case studies</li></ul>
+          </article>
+          <article class="rd-svc">
+            <span class="rd-svc-num">03</span>
+            <div class="rd-svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4z"/></svg></div>
+            <h3>Branding &amp; graphics</h3>
+            <p>Visual identities, campaign creatives and social content that keep your brand consistent and memorable.</p>
+            <ul><li>Identity</li><li>Campaigns</li><li>Social creatives</li></ul>
+          </article>
+          <article class="rd-svc">
+            <span class="rd-svc-num">04</span>
+            <div class="rd-svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></div>
+            <h3>Prototypes &amp; handoff</h3>
+            <p>Interactive prototypes you can test with users, and tidy Figma files developers can build from.</p>
+            <ul><li>Figma</li><li>Prototyping</li><li>Dev handoff</li></ul>
+          </article>
+        </div>
 
-                <article class="ProjectHeading">Freelancer</article>
-                <span class="roleC">Graphic Designer & UI/UX Designer</span>
-                <p class="ProjectDescription">
-                  Provided tailored design solutions for various clients, specializing in graphic design and UI/UX development. Created visually compelling graphics and intuitive user interfaces that enhance user experience and engagement. Collaborated closely with clients to understand their vision and deliver high-quality designs on time, leveraging industry best practices to ensure functionality and aesthetic appeal.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: 2022 - Present</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 2 -->
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
-               
-                <article class="ProjectHeading">University Living</article>
-                <span class="roleC">Visual Communication Intern</span>
-                <p class="ProjectDescription">
-                  Assisted in the development of visual content for marketing and promotional materials. Collaborated with the design team to create engaging graphics and layouts, enhancing brand visibility across various platforms. Gained hands-on experience in graphic design and UI/UX design, contributing to projects that improved communication strategies and user engagement.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: June 2024 - July 2024 </span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 3 -->
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
-               
-                <article class="ProjectHeading">Bharat Tex</article>
-                <span class="roleC">Volunteer Visual Merchandiser</span>
-                <p class="ProjectDescription">
-                  Assisted in creating visually appealing displays to enhance product visibility and customer engagement. Collaborated with the team to design and implement merchandising strategies that aligned with seasonal themes and promotions, effectively showcasing the brand's offerings and driving sales.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: March 2024</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 4 -->
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
-               
-                <article class="ProjectHeading">Design Koktail</article>
-                <span class="roleC">Graphic Designer</span>
-                <p class="ProjectDescription">
-                  Developed innovative visual concepts and designs for a variety of projects, including branding, marketing materials, and digital content. Collaborated with cross-functional teams to ensure design alignment with client goals and brand identity. Utilized industry-standard design software to create engaging graphics that effectively communicated messages and enhanced overall user experience.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: June 2023 - August 2023 </span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 5 -->
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
-               
-                <article class="ProjectHeading">Simmi Foundation</article>
-                <span class="roleC">Graphic Designer</span>
-                <p class="ProjectDescription">
-                  Created impactful visual content for marketing campaigns and promotional materials, supporting the foundation’s mission. Collaborated with team members to develop graphics that effectively communicated messages and engaged the community, enhancing overall brand visibility and outreach efforts.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: February 2023 - May 2023</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 5 -->
-          <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box pb2 project-box5" id="project-box5">
-              <div class="info-div info-ld">
-               
-                <article class="ProjectHeading">Unique Power</article>
-                <span class="roleC">Graphic Designer & Video Editor</span>
-                <p class="ProjectDescription">
-                  Developed visually compelling graphics and edited engaging video content for promotional campaigns. Collaborated with the creative team to create cohesive branding materials, ensuring alignment with marketing objectives. Utilized design and editing software to produce high-quality visuals that enhanced audience engagement and effectively conveyed the brand's message.
-                </p>
-                <div class="project-buttons">
-                  <a href="#" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Duration: August 2023 - September 2023</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
+        <ol class="rd-process" style="list-style:none">
+          <li class="rd-step rd-reveal"><b>Discover</b><span>Goals, users and constraints, so we solve the right problem first.</span></li>
+          <li class="rd-step rd-reveal"><b>Design</b><span>Wireframes and polished UI, reviewed with you at every step.</span></li>
+          <li class="rd-step rd-reveal"><b>Prototype</b><span>Clickable flows to test and refine before anything is built.</span></li>
+          <li class="rd-step rd-reveal"><b>Hand off</b><span>Clean files, specs and support while your team ships it.</span></li>
+        </ol>
+
+        <div class="rd-band rd-reveal">
+          <h3>Got a project in mind? <em>Let&rsquo;s talk.</em></h3>
+          <a class="rd-btn" href="mailto:parul.kumari@nift.ac.in?subject=Project%20enquiry" data-magnetic="0.25">Start a project <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
         </div>
       </div>
     </section>
 
-
-
-    <!-- Projects -->
-    <section class="projects-section-container" id="projects">
-      <div class="projects-section-div">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="My projects starts from here">
-            Projects
-          </h2>
-          <p class="sectionHeadingP"></p>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="rd-section" id="ex" aria-labelledby="rd-ex-h">
+      <div class="rd-wrap">
+        <div class="rd-head rd-reveal">
+          <div>
+            <p class="rd-eyebrow"><b>03</b> Experience</p>
+            <h2 class="rd-h2" id="rd-ex-h">Where I&rsquo;ve <em>worked</em></h2>
+          </div>
+          <p class="rd-sub">Product teams, agencies and my own freelance practice. Tap a role to read what I did there.</p>
         </div>
-        <div class="project-boxes-div">
-          
-          <div data-aos="fade-up" class="project-box-wrapper">
-            <div class="project-box project-box2" id="project-box2">
-              <div class="info-div">
-                <article class="ProjectHeading">Vaultify: Financial App Design</article>
-                <p class="ProjectDescription">
-                  Vaultify helps users track expenses, manage budgets, and visualize their financial goals with ease. Designed for both usability and aesthetic appeal, the interface balances functionality with a user-friendly design.
-                </p>
-                <div class="project-buttons">
-                  <a href="https://www.behance.net/gallery/224284721/Vaultify-Financial-App-Design" target="_blank" class="github-redirect"
-                    aria-label="Visit Pexelicons on GitHub">
-                    <img src="src/png/behance.png" alt="github redirect button" />
-                  </a>
-                  <a href="https://www.behance.net/gallery/224284721/Vaultify-Financial-App-Design" target="_blank" class="cta"
-                    aria-label="Visit Pexelicons Live">
-                    <span>Live view</span>
-                    <svg viewBox="0 0 13 10" height="10px" width="15px">
-                      <path d="M1,5 L11,5"></path>
-                      <polyline points="8 1 12 5 8 9"></polyline>
-                    </svg>
-                  </a>
-                </div>
+        <ul class="rd-exp-list" id="rd-exp-list"></ul>
+        <div class="rd-work-foot rd-reveal">
+          <a class="rd-btn rd-btn--ghost" href="src/pdf/resume.pdf" target="_blank" rel="noopener">View full resume <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="rd-section rd-section--alt" id="about" aria-labelledby="rd-about-h">
+      <div class="rd-wrap">
+        <div class="rd-head rd-reveal">
+          <div>
+            <p class="rd-eyebrow"><b>04</b> About</p>
+            <h2 class="rd-h2" id="rd-about-h">The designer <em>behind</em> the work</h2>
+          </div>
+        </div>
+
+        <div class="rd-about">
+          <div class="rd-portrait rd-reveal">
+            <div class="rd-portrait-frame" id="rd-pf">
+              <img src="src/png/parul.jpg" alt="Portrait of Parul Kumari" loading="lazy" />
+              <div class="rd-pf-fx" aria-hidden="true">
+                <img class="rd-pf-duo" src="src/png/parul.jpg" alt="" loading="lazy" />
+                <span class="rd-pf-tint"></span>
+                <span class="rd-pf-dots"></span>
               </div>
-              <div class="image-div">
-                <img src="src/png/vaultify.png" alt="Kaashth Kari Project" />
+              <span class="rd-pf-ring" aria-hidden="true"></span>
+              <span class="rd-pf-glare" aria-hidden="true"></span>
+              <span class="rd-pf-grain" aria-hidden="true"></span>
+            </div>
+            <span class="rd-sticker">Hi, I&rsquo;m Parul &#128075;</span>
+          </div>
+
+          <div>
+            <p class="rd-lead rd-reveal">I&rsquo;m a UI/UX designer and digital visual artist who loves building things that live on the <em>internet</em>.</p>
+            <div class="rd-prose rd-reveal">
+              <p>With a passion for detail and creativity, I specialise in user-centred design that delivers impactful visual solutions, from first wireframe to polished, accessible, responsive interfaces.</p>
+              <p>I&rsquo;m currently a UI/UX Designer at Imarti Media, and have previously worked with Buffalo Soldiers, Mr Button, Design Koktail, Simmi Foundation and Bharat Tex, in roles spanning product design, graphic design, video editing and visual merchandising.</p>
+              <p>I enjoy collaborating with teams and working independently, always pushing the boundaries of design.</p>
+            </div>
+            <div class="rd-about-cta rd-reveal">
+              <a class="rd-btn rd-btn--primary" href="mailto:parul.kumari@nift.ac.in?subject=Let%27s%20work%20together">Let&rsquo;s work together <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
+              <a class="rd-btn rd-btn--ghost" href="src/pdf/resume.pdf" target="_blank" rel="noopener">Download resume</a>
+            </div>
+
+            <div class="rd-block rd-reveal" id="skills">
+              <h3>What I do</h3>
+              <ul class="rd-tags">
+                <li>UI/UX Design</li><li>Graphic Design</li><li>Wireframing &amp; Prototyping</li><li>Frontend Web Design</li><li>Digital Concept Art</li><li>Video Editing</li><li>Visual Merchandising</li>
+              </ul>
+            </div>
+
+            <div class="rd-block rd-reveal">
+              <h3>Tools</h3>
+              <ul class="rd-tools">
+                <li class="rd-tool"><img src="src/png/figmalogo.png" alt="" loading="lazy" />Figma</li>
+                <li class="rd-tool"><img src="src/png/ailogo.png" alt="" loading="lazy" />Illustrator</li>
+                <li class="rd-tool"><img src="src/png/xd.png" alt="" loading="lazy" />Adobe XD</li>
+                <li class="rd-tool"><img src="src/png/ae.png" alt="" loading="lazy" />After Effects</li>
+                <li class="rd-tool"><img src="src/png/pr.png" alt="" loading="lazy" />Premiere Pro</li>
+                <li class="rd-tool"><img src="src/png/ld.png" alt="" loading="lazy" />InDesign</li>
+                <li class="rd-tool"><img src="src/png/cad.png" alt="" loading="lazy" />AutoCAD</li>
+                <li class="rd-tool"><img src="src/png/m.png" alt="" loading="lazy" />Maya</li>
+              </ul>
+            </div>
+
+            <div class="rd-block rd-reveal">
+              <h3>Education</h3>
+              <div class="rd-edu">
+                <div class="rd-edu-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg></div>
+                <div><b>Bachelor of Design (B.Des)</b><span>National Institute of Fashion Technology (NIFT) &middot; currently pursuing</span></div>
               </div>
             </div>
           </div>
-
-           <!-- ---------------------- -->
-           <div class="project-box-wrapper" data-aos="fade-up">
-            <div class="project-box project-box3" id="project-box3">
-              <div class="info-div">
-                <article class="ProjectHeading">Case Study: MPokketApp</article>
-                <p class="ProjectDescription">
-                  This case study analyzes the interface design of the mPokket mobile app, a lending platform aimed at students and young professionals. It evaluates the app's target audience, usability, and key design challenges.
-                </p>
-                <div class="project-buttons">
-                  <a href="https://www.behance.net/gallery/224218905/Case-Study-MPokket-App" target="_blank" class="github-redirect"
-                    aria-label="Visit Netflix clone on GitHub">
-                    <img src="src/png/behance.png" alt="github redirect button" />
-                  </a>
-                  <a href="https://www.behance.net/gallery/224218905/Case-Study-MPokket-App" target="_blank" class="cta"
-                    aria-label="Visit netflix clone live">
-                    <span>Live view</span>
-                    <svg viewBox="0 0 13 10" height="10px" width="15px">
-                      <path d="M1,5 L11,5"></path>
-                      <polyline points="8 1 12 5 8 9"></polyline>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="image-div">
-                <img src="src/png/mpokket.png" alt="netflix clone website preview image" />
-              </div>
-            </div>
-          </div>
-               <!-- ---------------------- -->
-               <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box3" id="project-box3">
-                  <div class="info-div">
-                    <article class="ProjectHeading">Case Study: Souled store App</article>
-                    <p class="ProjectDescription">
-                      This project foucs on redesigning the UX, refining navigation, and optimizing user flows like course
-                      searches, all while maintaining the brand's identity and visual appeal.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/216495357/Case-Study-Souled-store-App" target="_blank"
-                        class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/216495357/Case-Study-Souled-store-App" target="_blank" class="cta"
-                        aria-label="Visit netflix clone live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/souled.png" alt="fashion icon" />
-                  </div>
-                </div>
-              </div>
-    
-              <!-- ---------------------- -->
-    
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box3" id="project-box3">
-                  <div class="info-div">
-                    <article class="ProjectHeading">UI UX: Dot & Key</article>
-                    <p class="ProjectDescription">
-                      Dot & Key is a skincare brand that focuses on creating products that ar innovative, effective, and
-                      safe. Known for their unique formulations and high-quality ingredients.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/212568913/UI-Study-Redesign-of-Dot-Key-App" target="_blank"
-                        class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/212568913/UI-Study-Redesign-of-Dot-Key-App" target="_blank"
-                        class="cta" aria-label="Visit netflix clone live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/dotkey.png" alt="dotkey" />
-                  </div>
-                </div>
-              </div>
-              <!-- ---------------------- -->
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box5" id="project-box5">
-                  <div class="info-div">
-    
-                    <article class="ProjectHeading">Food Line - Food Donation App</article>
-                    <p class="ProjectDescription">
-                      An application that links food donors with organizations and individuals in need, streamlining the
-                      donation process and minimizing food waste.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/195531883/FOODLINE-FOOD-DONATION-APP" target="_blank"
-                        class="github-redirect" aria-label="Visit Pexelicons on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/195531883/FOODLINE-FOOD-DONATION-APP" target="_blank"
-                        class="cta" aria-label="Visit Pexelicons Live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/food.png" alt="Food Donation APP" />
-                  </div>
-                </div>
-              </div>
-    
-                <!-- ---------------------- -->
-                <div data-aos="fade-up" class="project-box-wrapper">
-                  <div class="project-box project-box2" id="project-box2">
-                    <div class="info-div">
-                      <article class="ProjectHeading">Kaashth Kari - Banaras Wood Carving</article>
-                      <p class="ProjectDescription">
-                        Craft Research and Documentation seeks to facilitate students' comprehension of the diverse crafts and
-                        cultural practices of India while fostering empathy towards artisans.
-                      </p>
-                      <div class="project-buttons">
-                        <a href="https://www.behance.net/gallery/195738421/Craft-Research-Documentation-Banaras-Wood-Carving"
-                          target="_blank" class="github-redirect" aria-label="Visit Pexelicons on GitHub">
-                          <img src="src/png/behance.png" alt="behance" />
-                        </a>
-                        <a href="https://www.behance.net/gallery/195738421/Craft-Research-Documentation-Banaras-Wood-Carving"
-                          target="_blank" class="cta" aria-label="Visit Pexelicons Live">
-                          <span>View</span>
-                          <svg viewBox="0 0 13 10" height="10px" width="15px">
-                            <path d="M1,5 L11,5"></path>
-                            <polyline points="8 1 12 5 8 9"></polyline>
-                          </svg>
-                        </a>
-                      </div>
-                    </div>
-                    <div class="image-div">
-                      <img src="src/png/kashthkari.png" alt="KaashthKari Project" />
-                    </div>
-                  </div>
-                </div>
-             
-            
-              <!-- ---------------------- -->
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box3" id="project-box3">
-                  <div class="info-div">
-                    <article class="ProjectHeading">Aatank</article>
-                    <p class="ProjectDescription">
-                      Aatank is the only terror you'll experience in the overwhelming surge of electrifying music, laughter,
-                      and an unforgettable new year's celebration
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/212956687/BRANDING-AND-PROMOTION-AATANK" target="_blank"
-                        class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/212956687/BRANDING-AND-PROMOTION-AATANK" target="_blank"
-                        class="cta" aria-label="Visit netflix clone live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/aatank.png" alt="aatank" />
-                  </div>
-                </div>
-              </div>
-    
-              <!-- ---------------------- -->
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box3" id="project-box3">
-                  <div class="info-div">
-                    <article class="ProjectHeading">Branding & Promotion: Kaleido</article>
-                    <p class="ProjectDescription">
-                      Kaleido is a hypothetical lifestyle brand that celebrates individuality and self expression through
-                      vibrant, and versatile products.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/212953211/Branding-and-Promotion-Kaleido" target="_blank"
-                        class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/212953211/Branding-and-Promotion-Kaleido" target="_blank"
-                        class="cta" aria-label="Visit netflix clone live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/kaleido.png" alt="kaleido" />
-                  </div>
-                </div>
-              </div>
-    
-    
-    
-            
-    
-    
-              <!-- ---------------------- -->
-              <!-- <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box2" id="project-box2">
-                  <div class="info-div">
-    
-                    <article class="ProjectHeading">Pearl Jewellery</article>
-                    <p class="ProjectDescription">
-                      Pearl specializes in crafting exquisite, ethically sourced jewelry designed for affluent consumers who
-                      appreciate luxury and prioritize social responsibility.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/193067885/Corporate-identity-Pearl-jewellers" target="_blank"
-                        class="github-redirect" aria-label="Visit Aquaregia on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/193067885/Corporate-identity-Pearl-jewellers" target="_blank"
-                        class="cta" aria-label="Visit Aquaregia Live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/pearl.png" alt="Aquaregia website preview image" />
-                  </div>
-                </div>
-              </div> -->
-    
-                
-    
-             
-           
-    
-              <!-- ---------------------- -->
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box3" id="project-box3">
-                  <div class="info-div">
-                    <article class="ProjectHeading">METROSPOTTER</article>
-                    <p class="ProjectDescription">
-                      METROSPOTTER offers real-time updates on your current location, upcoming stations, and transfer
-                      points, ensuring that you never miss your stop.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/205169173/Case-Study-Delhi-Metro/modules/1164716079"
-                        target="_blank" class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/205169173/Case-Study-Delhi-Metro/modules/1164716079"
-                        target="_blank" class="cta" aria-label="Visit netflix clone live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/metro.png" alt="Metro" />
-                  </div>
-                </div>
-              </div>
-    
-                <!-- ---------------------- -->
-                <div class="project-box-wrapper" data-aos="fade-up">
-                  <div class="project-box project-box3" id="project-box3">
-                    <div class="info-div">
-                      <article class="ProjectHeading">Case Study: FDDI Website</article>
-                      <p class="ProjectDescription">
-                        This case study explores the user experience design process for the FDDI website, focusing on
-                        enhancing usability and accessibility.
-                      </p>
-                      <div class="project-buttons">
-                        <a href="https://www.behance.net/gallery/195920205/UX-Case-study-FDDI-website" target="_blank"
-                          class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                          <img src="src/png/behance.png" alt="behance" />
-                        </a>
-                        <a href="https://www.behance.net/gallery/195920205/UX-Case-study-FDDI-website" target="_blank" class="cta"
-                          aria-label="Visit netflix clone live">
-                          <span>View</span>
-                          <svg viewBox="0 0 13 10" height="10px" width="15px">
-                            <path d="M1,5 L11,5"></path>
-                            <polyline points="8 1 12 5 8 9"></polyline>
-                          </svg>
-                        </a>
-                      </div>
-                    </div>
-                    <div class="image-div">
-                      <img src="src/png/fddi.png" alt="FDDI" />
-                    </div>
-                  </div>
-                </div>
-    
-              <!-- ---------------------- -->
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box3" id="project-box3">
-                  <div class="info-div">
-                    <article class="ProjectHeading">Fashion Styling: Fashion Icon Looks</article>
-                    <p class="ProjectDescription">
-                      This project explores iconic looks from legendary figures in fashion, blending timeless elegance with
-                      contemporary flair to create bold, statement-making ensembles.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/214702325/Fashion-Styling-Fashion-Icon-Looks" target="_blank"
-                        class="github-redirect" aria-label="Visit Netflix clone on GitHub">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/214702325/Fashion-Styling-Fashion-Icon-Looks" target="_blank"
-                        class="cta" aria-label="Visit netflix clone live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-              
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/fashion-icon.png" alt="fashion icon" />
-                  </div>
-                </div>
-              </div>
-              
-              <!-- ---------------------- -->
-              <div class="project-box-wrapper" data-aos="fade-up">
-                <div class="project-box project-box4" id="project-box4">
-                  <div class="info-div">
-                    <article class="ProjectHeading">Fashion Styling: Editorial Shoot</article>
-                    <p class="ProjectDescription">
-                      Designed and executed captivating fashion looks for editorial shoots, blending creativity with current
-                      trends to enhance brand identity.
-                    </p>
-                    <div class="project-buttons">
-                      <a href="https://www.behance.net/gallery/208087369/Fashion-Styling-Editorial-Shoot" target="_blank"
-                        class="github-redirect" aria-label="Visit qr generator on github">
-                        <img src="src/png/behance.png" alt="behance" />
-                      </a>
-                      <a href="https://www.behance.net/gallery/208087369/Fashion-Styling-Editorial-Shoot" target="_blank" class="cta"
-                        aria-label="Visit qr generator live">
-                        <span>View</span>
-                        <svg viewBox="0 0 13 10" height="10px" width="15px">
-                          <path d="M1,5 L11,5"></path>
-                          <polyline points="8 1 12 5 8 9"></polyline>
-                        </svg>
-                      </a>
-                    </div>
-                  </div>
-                  <div class="image-div">
-                    <img src="src/png/fashion.png" alt="qr generator website preview image" />
-                  </div>
-                </div>
-              </div>
-
-          <!-- ---------------------- -->
         </div>
       </div>
     </section>
   </main>
   <!-- main ends here -->
 
-  <footer id="footer">
-    <button class="fas" id="backtotopbutton" onclick="scrolltoTopfunction()">
-      <article aria-label="Back to top">&#8592;BACK TO TOP</article>
-    </button>
-    <div class="footer-background">
-      <div class="footer-blob"></div>
-    </div>
-    <div class="footer-foreground">
-      <div class="footercontainer">
-        <div class="two-words">
-          <article tabindex="0" aria-label="Learning, Living, and Leveling Up, my quote">
-            Imagining, Crafting, and Perfecting.
-          </article>
-        </div>
-        <div class="social-media-container">
-          <div class="getintouch-heading">
-            <article>Say Hello👋🏻</article>
-          </div>
-          <div class="logos">
-            <a href="https://www.instagram.com/parulsrivastva/" target="_blank" tabindex="0"
-              aria-label="My instagram"><svg viewBox="0 0 448 512" class="SocialHandle">
-                <path
-                  d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
-              </svg></a>
+  <!-- ============ FOOTER ============ -->
+  <footer class="rd-footer" id="footer">
+    <div class="rd-foot-glow" aria-hidden="true"></div>
+    <div class="rd-footer-inner">
+      <p class="rd-foot-eyebrow rd-reveal"><span class="rd-dot" aria-hidden="true"></span>Taking on new projects &amp; roles</p>
+      <h2 class="rd-foot-title rd-reveal">Have a project?<br />Let&rsquo;s make it <em>great.</em></h2>
 
-            <a href="https://www.linkedin.com/in/parul-kumari-9b5609290" target="_blank"
-              aria-label="My Linkdin"><svg class="SocialHandle" viewBox="0 0 448 512">
-                <path
-                  d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
-              </svg></a>
-
-            <a href="https://www.behance.net/parulcreation" target="_blank" aria-label="My github">
-              <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 32 32"
-              style="fill:#FFFFFF;">
-              <path d="M 1 6.75 L 1 25.25 L 9.9375 25.25 C 10.765625 25.25 16.46875 25.082031 16.46875 19.875 C 16.46875 16.621094 14.230469 15.515625 13.09375 15.1875 C 13.929688 14.792969 15.59375 13.855469 15.59375 11.34375 C 15.59375 9.945313 15.394531 6.75 9.6875 6.75 Z M 21.375 8.46875 L 21.375 10.15625 L 28.28125 10.15625 L 28.28125 8.46875 Z M 5.0625 9.90625 L 8.875 9.90625 C 9.234375 9.90625 11.65625 9.714844 11.65625 12.03125 C 11.65625 14.011719 9.90625 14.21875 9.1875 14.21875 L 5.0625 14.21875 Z M 25 11.6875 C 19.777344 11.6875 18.6875 16.222656 18.6875 18.1875 C 18.6875 24.019531 23.46875 24.6875 25 24.6875 C 29.128906 24.6875 30.300781 22.015625 30.78125 20.53125 L 27.78125 20.53125 C 27.664063 20.914063 26.789063 22.15625 25.125 22.15625 C 22.335938 22.15625 22.09375 19.976563 22.09375 19 L 30.96875 19 C 31.148438 15.625 29.671875 11.6875 25 11.6875 Z M 24.90625 14.21875 C 25.738281 14.21875 26.410156 14.460938 26.8125 14.90625 C 27.214844 15.355469 27.511719 16.011719 27.59375 16.875 L 22.09375 16.875 C 22.109375 16.636719 22.164063 16.363281 22.25 16.0625 C 22.335938 15.753906 22.46875 15.460938 22.6875 15.1875 C 22.90625 14.917969 23.210938 14.683594 23.5625 14.5 C 23.921875 14.3125 24.367188 14.21875 24.90625 14.21875 Z M 5.0625 17 L 9.46875 17 C 10.34375 17 12.40625 17.136719 12.40625 19.65625 C 12.40625 22.097656 9.808594 22.09375 9.40625 22.09375 L 5.0625 22.09375 Z"></path>
-              </svg>
-            </a>
-
-            <a href="mailto:parul.kumari@nift.ac.in" target="_blank" aria-label="My G mail"><svg id="GmailLogo"
-                viewBox="0 0 512 512">
-                <path
-                  d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z" />
-              </svg></a>
+      <div class="rd-foot-row rd-reveal">
+        <div>
+          <a class="rd-mail" href="mailto:parul.kumari@nift.ac.in">parul.kumari@nift.ac.in</a>
+          <div class="rd-foot-actions" style="margin-top:24px">
+            <button class="rd-btn rd-btn--ghost" type="button" data-copy="parul.kumari@nift.ac.in">Copy email</button>
+            <a class="rd-btn rd-btn--ghost" href="src/pdf/resume.pdf" target="_blank" rel="noopener">Resume <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
           </div>
         </div>
-        <div class="footer-avatar-container">
-          <img src="src/png/footer-avatar-vinod.png" alt="animation-head" class="footer-avatar-img" id="footer-wala-avatar"/>
-          <div class="footer-avatar-face">
-            <div class="footer-avatar-eye footer-left-eye">
-              <div class="footer-pupil"></div>
-            </div>
-            <div class="footer-avatar-eye footer-right-eye">
-              <div class="footer-pupil"></div>
-            </div>
-          </div>
+        <a class="rd-magnet" href="mailto:parul.kumari@nift.ac.in?subject=Let%27s%20work%20together" data-magnetic="0.35" aria-label="Say hello by email">
+          <span>Say hello <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></span>
+        </a>
+      </div>
+
+      <div class="rd-foot-grid rd-reveal">
+        <div class="rd-foot-about">
+          <h3>Parul Kumari</h3>
+          <p>UI/UX and graphic designer. Imagining, crafting and perfecting digital experiences for brands and products.</p>
         </div>
-        <div class="footer-bottom">
-          <article>
-            Design with 💖 From India
-          </article>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#ex">Experience</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Elsewhere</h3>
+          <ul>
+            <li><a href="https://www.behance.net/parulcreation" target="_blank" rel="noopener">Behance <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/parul-kumari-9b5609290" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a></li>
+            <li><a href="https://www.instagram.com/parulsrivastva/" target="_blank" rel="noopener">Instagram <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Local time</h3>
+          <div class="rd-clock" id="rd-clock" aria-live="off">--:--</div>
+          <span class="rd-clock-sub">India (IST) &middot; replies within a day</span>
         </div>
       </div>
     </div>
+
+    <p class="rd-wordmark" aria-hidden="true">PARUL KUMARI</p>
+
+    <div class="rd-foot-bar">
+      <div>
+        <span>&copy; 2026 Parul Kumari. All rights reserved.</span>
+        <button type="button" data-top>Back to top &uarr;</button>
+      </div>
+    </div>
   </footer>
+  <div class="rd-toast" role="status" aria-live="polite"></div>
   <!-- footer ends here -->
 
-  <script src="main.js"></script>
 
   <script>
     // Experience data
@@ -1321,133 +822,207 @@
       },
     ];
 
-    function createExperienceCard(exp) {
-      const wrapper = document.createElement("div");
-      wrapper.className = "project-box-wrapper";
-      wrapper.setAttribute("data-aos", "fade-up");
-      wrapper.innerHTML = `
-        <div class="project-box pb2 project-box5">
-          <div class="info-div info-ld">
-            <article class="ProjectHeading">${exp.company}</article>
-            <span class="roleC">${exp.role}</span>
-            <p class="ProjectDescription">
-              ${exp.description}
-            </p>
-            <div class="project-buttons">
-              <a href="${exp.link || "#"}" target="_blank" class="cta" aria-label="Experience duration link">
-                <span>${exp.duration}</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      `;
-      return wrapper;
+    function esc(t) {
+      return String(t).replace(/[&<>"]/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+      });
+    }
+    var RD_ARROW =
+      '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5 4h7v7"/></svg>';
+
+    // Cover template data: brand name, category and accent colour per project (keyed by url).
+    var PROJECT_META = {
+      "https://pluspluslifesciences.com/pages/trimacare": {
+            "brand": "Trimacare",
+            "category": "Healthcare",
+            "accent": "#F2799A"
+      },
+      "https://pluspluslifesciences.com/": {
+            "brand": "Plus Plus Life Sciences",
+            "category": "Healthcare",
+            "accent": "#5B6CFF"
+      },
+      "https://pluspluslifesciences.com/products/prekonceve-for-dor": {
+            "brand": "PreKonceve DOR",
+            "category": "Healthcare",
+            "accent": "#E0527A"
+      },
+      "https://pluspluslifesciences.com/products/prekonceve-for-pcos": {
+            "brand": "PreKonceve PCOS",
+            "category": "Healthcare",
+            "accent": "#E8456B"
+      },
+      "https://kohinoorindianrum.com/": {
+            "brand": "Kohinoor Indian Rum",
+            "category": "Beverage",
+            "accent": "#C98A2B"
+      },
+      "https://www.nasscom.in/ntlf/": {
+            "brand": "NASSCOM NTLF",
+            "category": "Technology",
+            "accent": "#F26B3A"
+      },
+      "https://www.dsci.in/cyber-security-awareness-month-2025/": {
+            "brand": "Cyber Suraksha Drive",
+            "category": "Cybersecurity",
+            "accent": "#2D7FF9"
+      },
+      "https://ghdinfra.com/": {
+            "brand": "GHD Infra",
+            "category": "Real estate",
+            "accent": "#1FA37A"
+      },
+      "https://www.healyos.com/": {
+            "brand": "Healyos",
+            "category": "Healthcare",
+            "accent": "#19B5A5"
+      },
+      "https://sharmachandan.in/": {
+            "brand": "Chandan Sharma",
+            "category": "Personal brand",
+            "accent": "#F5B83D"
+      },
+      "https://sanchetihospital.org/": {
+            "brand": "Sancheti Hospital",
+            "category": "Healthcare",
+            "accent": "#2E86DE"
+      },
+      "https://www.behance.net/gallery/224284721/Vaultify-Financial-App-Design": {
+            "brand": "Vaultify",
+            "category": "Fintech",
+            "accent": "#6C5CE7"
+      },
+      "https://www.behance.net/gallery/224218905/Case-Study-MPokket-App": {
+            "brand": "mPokket",
+            "category": "Fintech",
+            "accent": "#19C37D"
+      },
+      "https://www.behance.net/gallery/216495357/Case-Study-Souled-store-App": {
+            "brand": "The Souled Store",
+            "category": "Fashion",
+            "accent": "#E63946"
+      },
+      "https://www.behance.net/gallery/212568913/UI-Study-Redesign-of-Dot-Key-App": {
+            "brand": "Dot & Key",
+            "category": "Beauty",
+            "accent": "#FF7A59"
+      },
+      "https://www.behance.net/gallery/195531883/FOODLINE-FOOD-DONATION-APP": {
+            "brand": "Food Line",
+            "category": "Social impact",
+            "accent": "#FF9F1C"
+      },
+      "https://www.behance.net/gallery/195738421/Craft-Research-Documentation-Banaras-Wood-Carving": {
+            "brand": "Kaashth Kari",
+            "category": "Craft research",
+            "accent": "#B7791F"
+      },
+      "https://www.behance.net/gallery/212956687/BRANDING-AND-PROMOTION-AATANK": {
+            "brand": "Aatank",
+            "category": "Event branding",
+            "accent": "#FF3D71"
+      },
+      "https://www.behance.net/gallery/212953211/Branding-and-Promotion-Kaleido": {
+            "brand": "Kaleido",
+            "category": "Lifestyle brand",
+            "accent": "#A855F7"
+      },
+      "https://www.behance.net/gallery/205169173/Case-Study-Delhi-Metro/modules/1164716079": {
+            "brand": "Metrospotter",
+            "category": "Transit",
+            "accent": "#F25C54"
+      },
+      "https://www.behance.net/gallery/195920205/UX-Case-study-FDDI-website": {
+            "brand": "FDDI",
+            "category": "Education",
+            "accent": "#3B82F6"
+      },
+      "https://www.behance.net/gallery/214702325/Fashion-Styling-Fashion-Icon-Looks": {
+            "brand": "Fashion Icon Looks",
+            "category": "Styling",
+            "accent": "#EC4899"
+      },
+      "https://www.behance.net/gallery/208087369/Fashion-Styling-Editorial-Shoot": {
+            "brand": "Editorial Shoot",
+            "category": "Styling",
+            "accent": "#F97316"
+      }
+};
+
+    function createProjectCard(project, i) {
+      var isCase = /behance\.net/.test(project.url);
+      var parts = String(project.title).split(" - ");
+      var name = parts[0];
+      var sub = parts.slice(1).join(" - ");
+      var n = String(i + 1).length < 2 ? "0" + (i + 1) : String(i + 1);
+      var a = document.createElement("a");
+      a.className = "rd-proj rd-reveal";
+      a.href = project.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.setAttribute("data-kind", isCase ? "case" : "site");
+      a.setAttribute(
+        "aria-label",
+        project.title + (isCase ? " (case study on Behance)" : " (live website)")
+      );
+      var meta = PROJECT_META[project.url] || {};
+      var brand = meta.brand || name;
+      var accent = meta.accent || "#d1e659";
+      a.innerHTML =
+        '<div class="rd-proj-media" style="--a:' + esc(accent) + '">' +
+        '<span class="rd-cover-brand">' + esc(brand) + "</span>" +
+        '<div class="rd-cover-meta">' +
+        (meta.category ? "<span>" + esc(meta.category) + "</span>" : "") +
+        "<span>" + (isCase ? "Case study" : "Website") + "</span></div>" +
+        '<div class="rd-cover-device" aria-hidden="true"><i></i>' +
+        '<img src="' + esc(project.imageSrc) + '" alt="" loading="lazy" /></div>' +
+        '<span class="rd-proj-num">' + n + "</span>" +
+        '<span class="rd-proj-go">' + RD_ARROW + "</span>" +
+        "</div>" +
+        '<div class="rd-proj-body">' +
+        '<span class="rd-proj-kind">' + (isCase ? "Case study" : "Live website") + "</span>" +
+        '<h3 class="rd-proj-title">' + esc(name) +
+        (sub ? '<span class="rd-proj-sub">' + esc(sub) + "</span>" : "") +
+        "</h3>" +
+        '<p class="rd-proj-desc">' + esc(project.description) + "</p>" +
+        "</div>";
+      return a;
     }
 
-    function createProjectCard(project) {
-      const wrapper = document.createElement("div");
-      wrapper.className = "project-box-wrapper";
-      wrapper.setAttribute("data-aos", "fade-up");
-      wrapper.innerHTML = `
-        <div class="${project.boxClass}">
-          <div class="info-div">
-            <article class="ProjectHeading">${project.title}</article>
-            <p class="ProjectDescription">
-              ${project.description}
-            </p>
-            <div class="project-buttons">
-              <a href="${project.url}" target="_blank" class="github-redirect" aria-label="Visit project on Behance">
-                <img src="src/png/behance.png" alt="behance" />
-              </a>
-              <a href="${project.url}" target="_blank" class="cta" aria-label="Open project">
-                <span>${project.ctaText}</span>
-                <svg viewBox="0 0 13 10" height="10px" width="15px">
-                  <path d="M1,5 L11,5"></path>
-                  <polyline points="8 1 12 5 8 9"></polyline>
-                </svg>
-              </a>
-            </div>
-          </div>
-          <div class="image-div">
-            <img src="${project.imageSrc}" alt="${project.imageAlt}" />
-          </div>
-        </div>
-      `;
-      return wrapper;
+    function createExperienceItem(exp, i) {
+      var duration = String(exp.duration).replace(/^Duration:\s*/i, "").trim();
+      var current = /present/i.test(duration);
+      var li = document.createElement("li");
+      li.className = "rd-exp rd-reveal" + (i === 0 ? " is-open" : "");
+      var id = "rd-exp-" + i;
+      li.innerHTML =
+        '<button class="rd-exp-head" type="button" aria-expanded="' + (i === 0) + '" aria-controls="' + id + '">' +
+        '<span class="rd-exp-date">' + esc(duration) + (current ? '<span class="rd-now-chip">Now</span>' : "") + "</span>" +
+        '<span class="rd-exp-who"><b>' + esc(exp.company) + "</b><i>" + esc(String(exp.role).replace(/\s{2,}/g, " ")) + "</i></span>" +
+        '<span class="rd-exp-plus" aria-hidden="true"></span>' +
+        "</button>" +
+        '<div class="rd-exp-body" id="' + id + '" role="region"><div><p>' + esc(exp.description) + "</p></div></div>";
+      return li;
     }
 
     (function renderDynamicSections() {
-      const experienceContainer = document.querySelector(
-        "#ex .project-boxes-div"
-      );
-      const projectsContainer = document.querySelector(
-        "#projects .project-boxes-div"
-      );
-
-      if (experienceContainer) {
-        experienceContainer.innerHTML = "";
-        experiencesData.forEach((exp) => {
-          experienceContainer.appendChild(createExperienceCard(exp));
+      var grid = document.getElementById("rd-work-grid");
+      var list = document.getElementById("rd-exp-list");
+      if (list) {
+        experiencesData.forEach(function (exp, i) {
+          list.appendChild(createExperienceItem(exp, i));
         });
       }
-
-      if (projectsContainer) {
-        projectsContainer.innerHTML = "";
-        projectsData.forEach((project) => {
-          projectsContainer.appendChild(createProjectCard(project));
+      if (grid) {
+        projectsData.forEach(function (project, i) {
+          grid.appendChild(createProjectCard(project, i));
         });
       }
     })();
   </script>
 
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
 
-  <script>
-    function openURL() {
-      var url = "src/pdf/resume.pdf";
-
-      window.open(url, "_blank");
-    }
-  </script>
-
-  <script>
-    const cursorInner = document.getElementById("cursor-inner");
-    const cursorOuter = document.getElementById("cursor-outer");
-    const links = document.querySelectorAll("a,label,button");
-
-    document.addEventListener("mousemove", function (e) {
-      const posX = e.clientX;
-      const posY = e.clientY;
-
-      cursorInner.style.left = `${posX}px`;
-      cursorInner.style.top = `${posY}px`;
-
-      // cursorOuter.style.left = `${posX}px`;
-      // cursorOuter.style.top = `${posY}px`;
-
-      cursorOuter.animate(
-        {
-          left: `${posX}px`,
-          top: `${posY}px`,
-        },
-        { duration: 500, fill: "forwards" }
-      );
-
-      links.forEach((link) => {
-        link.addEventListener("mouseenter", () => {
-          cursorInner.classList.add("hover");
-          cursorOuter.classList.add("hover");
-        });
-        link.addEventListener("mouseleave", () => {
-          cursorInner.classList.remove("hover");
-          cursorOuter.classList.remove("hover");
-        });
-      });
-    });
-  </script>
+  <script src="redesign.js"></script>
   
 </body>
 

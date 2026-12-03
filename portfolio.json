@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generatedOn": "2026-12-03",
+    "source": "Parul Kumari portfolio (index.html)",
+    "siteTitle": "Parul Kumari | Portfolio",
+    "siteDescription": "Parul Kumari | Portfolio, Visit and know about me & my projects/designs. I value simple content structure, clean design patterns, and thoughtful interactions.",
+    "keywords": [
+      "Parul Kumari",
+      "UI/UX Designer",
+      "Graphic Designer",
+      "Portfolio",
+      "NIFT"
+    ]
+  },
+  "basics": {
+    "name": "Parul Kumari",
+    "firstName": "Parul",
+    "lastName": "Kumari",
+    "headline": "UI/UX & Graphic Designer",
+    "roles": [
+      "UI/UX Designer",
+      "Graphic Designer",
+      "Digital Visual Artist"
+    ],
+    "tagline": "Imagining, Crafting, and Perfecting.",
+    "greeting": "Hello there 👋🏻 I'm Parul Kumari",
+    "email": "parul.kumari@nift.ac.in",
+    "phone": null,
+    "location": {
+      "city": null,
+      "country": "India"
+    },
+    "avatar": "src/png/parul.jpg",
+    "navAvatar": "src/png/nav-avatar.png",
+    "resume": "src/pdf/resume.pdf",
+    "availability": null
+  },
+  "summary": {
+    "short": "Innovative UI/UX and Graphic Designer with a Passion for Digital Concept Arts and Frontend Web Design. I Enjoy Crafting Delightful and Intuitive User Interfaces, Working Collaboratively, and Bringing Ideas to Life.",
+    "values": "I Prioritize Simple Content Structure, Elegant Design Patterns, and Engaging User Interactions.",
+    "about": [
+      "Hi! My name is Parul Kumari. I'm a UI/UX designer and digital visual artist. I love creating things that exist on the internet. With a passion for detail and creativity, I specialize in crafting user-centered designs that deliver impactful visual solutions.",
+      "I’m currently working on some exciting projects and have previously had the opportunity to collaborate with Design Koktail, Simmi Foundation, and Bharat Tex, where I took on a variety of roles, from graphic design to video editing and visual merchandising.",
+      "Currently, I’m pursuing a Bachelor of Design (B.Des) from National Institute of Fashion Technology, where I am further developing my skills. I enjoy collaborating with teams and working independently, always striving to push the boundaries of design."
+    ]
+  },
+  "socials": [
+    {
+      "platform": "LinkedIn",
+      "username": "parul-kumari-9b5609290",
+      "url": "https://www.linkedin.com/in/parul-kumari-9b5609290"
+    },
+    {
+      "platform": "Behance",
+      "username": "parulcreation",
+      "url": "https://www.behance.net/parulcreation"
+    },
+    {
+      "platform": "Instagram",
+      "username": "parulsrivastva",
+      "url": "https://www.instagram.com/parulsrivastva/"
+    },
+    {
+      "platform": "Email",
+      "username": null,
+      "url": "mailto:parul.kumari@nift.ac.in"
+    }
+  ],
+  "education": [
+    {
+      "institution": "National Institute of Fashion Technology (NIFT)",
+      "degree": "Bachelor of Design (B.Des)",
+      "field": null,
+      "startDate": null,
+      "endDate": null,
+      "current": true,
+      "note": "Currently pursuing (dates not specified on the site)"
+    }
+  ],
+  "skills": {
+    "design": [
+      "UI/UX Design",
+      "Graphic Design",
+      "Digital Concept Arts",
+      "Frontend Web Design",
+      "Prototyping and Wireframing",
+      "Wireframes",
+      "Interactive Prototypes",
+      "Visual Merchandising",
+      "Video Editing"
+    ],
+    "tools": [
+      {
+        "name": "Figma",
+        "icon": "src/png/figmalogo.png"
+      },
+      {
+        "name": "Adobe Illustrator",
+        "icon": "src/png/ailogo.png"
+      },
+      {
+        "name": "Adobe XD",
+        "icon": "src/png/xd.png"
+      },
+      {
+        "name": "Adobe After Effects",
+        "icon": "src/png/ae.png"
+      },
+      {
+        "name": "Adobe Premiere Pro",
+        "icon": "src/png/pr.png"
+      },
+      {
+        "name": "Adobe InDesign",
+        "icon": "src/png/ld.png"
+      },
+      {
+        "name": "AutoCAD",
+        "icon": "src/png/cad.png"
+      },
+      {
+        "name": "Autodesk Maya",
+        "icon": "src/png/m.png"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Imarti Media (Kent RO)",
+      "role": "UI/UX Designer",
+      "duration": "May 2026 - Present",
+      "startDate": "May 2026",
+      "endDate": "Present",
+      "current": true,
+      "description": "As a UI/UX Designer at Imarti Media, I create modern, intuitive, and visually engaging digital experiences. I focus on user-centered design, clean interfaces, thoughtful interactions, and responsive experiences while collaborating with teams to turn ideas into impactful digital products.",
+      "link": null
+    },
+    {
+      "company": "Buffalo Soldiers",
+      "role": "UI/UX Designer",
+      "duration": "July 2025 - April 2026",
+      "startDate": "July 2025",
+      "endDate": "April 2026",
+      "current": false,
+      "description": "Worked as a UI/UX Designer, focused on crafting user-centered digital experiences that are both visually appealing and highly functional. Involved understanding user needs, translating them into intuitive interfaces, and collaborating closely with developers and product teams to deliver seamless designs. Specialized in creating wireframes, interactive prototypes, and polished UI designs while ensuring accessibility and responsiveness across platforms.",
+      "link": null
+    },
+    {
+      "company": "Mr Button",
+      "role": "UI  UX  Designer Intern",
+      "duration": "Jan 2025 - April 2025",
+      "startDate": "Jan 2025",
+      "endDate": "April 2025",
+      "current": false,
+      "description": "Contributed to the website redesign of MR Button, designed the website for their sister brand Monteil, and created graphics for their upcoming t-shirt collections. Also developed banners and social media posts to support their digital marketing campaigns.",
+      "link": null
+    },
+    {
+      "company": "Freelancer",
+      "role": "Graphic Designer & UI/UX Designer",
+      "duration": "2022 - Present",
+      "startDate": "2022",
+      "endDate": "Present",
+      "current": true,
+      "description": "Provided tailored design solutions for various clients, specializing in graphic design and UI/UX development. Created visually compelling graphics and intuitive user interfaces that enhance user experience and engagement. Collaborated closely with clients to understand their vision and deliver high-quality designs on time, leveraging industry best practices to ensure functionality and aesthetic appeal.",
+      "link": null
+    },
+    {
+      "company": "University Living",
+      "role": "Visual Communication Intern",
+      "duration": "June 2024 - July 2024",
+      "startDate": "June 2024",
+      "endDate": "July 2024",
+      "current": false,
+      "description": "Assisted in the development of visual content for marketing and promotional materials. Collaborated with the design team to create engaging graphics and layouts, enhancing brand visibility across various platforms. Gained hands-on experience in graphic design and UI/UX design, contributing to projects that improved communication strategies and user engagement.",
+      "link": null
+    },
+    {
+      "company": "Bharat Tex",
+      "role": "Volunteer Visual Merchandiser",
+      "duration": "March 2024",
+      "startDate": "March 2024",
+      "endDate": "March 2024",
+      "current": false,
+      "description": "Assisted in creating visually appealing displays to enhance product visibility and customer engagement. Collaborated with the team to design and implement merchandising strategies that aligned with seasonal themes and promotions, effectively showcasing the brand's offerings and driving sales.",
+      "link": null
+    },
+    {
+      "company": "Design Koktail",
+      "role": "Graphic Designer",
+      "duration": "June 2023 - August 2023",
+      "startDate": "June 2023",
+      "endDate": "August 2023",
+      "current": false,
+      "description": "Developed innovative visual concepts and designs for a variety of projects, including branding, marketing materials, and digital content. Collaborated with cross-functional teams to ensure design alignment with client goals and brand identity. Utilized industry-standard design software to create engaging graphics that effectively communicated messages and enhanced overall user experience.",
+      "link": null
+    },
+    {
+      "company": "Simmi Foundation",
+      "role": "Graphic Designer",
+      "duration": "February 2023 - May 2023",
+      "startDate": "February 2023",
+      "endDate": "May 2023",
+      "current": false,
+      "description": "Created impactful visual content for marketing campaigns and promotional materials, supporting the foundation’s mission. Collaborated with team members to develop graphics that effectively communicated messages and engaged the community, enhancing overall brand visibility and outreach efforts.",
+      "link": null
+    },
+    {
+      "company": "Unique Power",
+      "role": "Graphic Designer & Video Editor",
+      "duration": "August 2023 - September 2023",
+      "startDate": "August 2023",
+      "endDate": "September 2023",
+      "current": false,
+      "description": "Developed visually compelling graphics and edited engaging video content for promotional campaigns. Collaborated with the creative team to create cohesive branding materials, ensuring alignment with marketing objectives. Utilized design and editing software to produce high-quality visuals that enhanced audience engagement and effectively conveyed the brand's message.",
+      "link": null
+    }
+  ],
+  "projects": [
+    {
+      "title": "Trimacare Pregnancy Supplement - Trimester-Wise Nutrition for Moms",
+      "description": "UI design for Trimacare™, a trimester-wise prenatal supplement range with 20+ nutrients, backed by WHO and ICMR guidelines and recommended by leading gynaecologists in India.",
+      "url": "https://pluspluslifesciences.com/pages/trimacare",
+      "platform": "Website",
+      "image": "src/png/trimacare.png",
+      "imageAlt": "Trimacare Pregnancy Supplement - Trimester-Wise Nutrition for Moms",
+      "brand": "Trimacare",
+      "category": "Healthcare",
+      "accentColor": "#F2799A"
+    },
+    {
+      "title": "Prenatal Vitamins - Pregnancy Multivitamin Supplement for Indian Women",
+      "description": "UI design for the Plus Plus Life Sciences storefront, presenting Trimacare™ trimester-specific prenatal vitamins with Iron, Calcium, DHA and Folic Acid, trusted by Indian doctors.",
+      "url": "https://pluspluslifesciences.com/",
+      "platform": "Website",
+      "image": "src/png/trimacare-home.png",
+      "imageAlt": "Prenatal Vitamins - Pregnancy Multivitamin Supplement for Indian Women",
+      "brand": "Plus Plus Life Sciences",
+      "category": "Healthcare",
+      "accentColor": "#5B6CFF"
+    },
+    {
+      "title": "PreKonceve™ DOR - Fertility Supplement for Low AMH & Diminished Ovarian Reserve",
+      "description": "UI design for the PreKonceve™ DOR product page, a fertility supplement created for women with low AMH and diminished ovarian reserve.",
+      "url": "https://pluspluslifesciences.com/products/prekonceve-for-dor",
+      "platform": "Website",
+      "image": "src/png/prekonceve-dor.png",
+      "imageAlt": "PreKonceve™ DOR - Fertility Supplement for Low AMH & Diminished Ovarian Reserve",
+      "brand": "PreKonceve DOR",
+      "category": "Healthcare",
+      "accentColor": "#E0527A"
+    },
+    {
+      "title": "PreKonceve™ PCOS - PCOS Fertility Supplement for Women",
+      "description": "UI design for the PreKonceve™ PCOS product page, a scientifically formulated supplement supporting hormonal balance, ovulation, egg quality and preconception nutrition.",
+      "url": "https://pluspluslifesciences.com/products/prekonceve-for-pcos",
+      "platform": "Website",
+      "image": "src/png/prekonceve-pcos.png",
+      "imageAlt": "PreKonceve™ PCOS - PCOS Fertility Supplement for Women",
+      "brand": "PreKonceve PCOS",
+      "category": "Healthcare",
+      "accentColor": "#E8456B"
+    },
+    {
+      "title": "Kohinoor Indian Dark Rum - UI/UX Design",
+      "description": "Kohinoor Indian Dark Rum is a premium dark rum brand that is known for its unique flavor and quality. This project is a UI/UX design for the brand's website.",
+      "url": "https://kohinoorindianrum.com/",
+      "platform": "Website",
+      "image": "src/png/kohinoor.png",
+      "imageAlt": "Kohinoor Indian Dark Rum - UI/UX Design",
+      "brand": "Kohinoor Indian Rum",
+      "category": "Beverage",
+      "accentColor": "#C98A2B"
+    },
+    {
+      "title": "Nasscom Technology - UI/UX Design",
+      "description": "UI design for the NASSCOM Technology & Leadership Forum, a leading technology event that connects innovation, leadership, and industry insights.",
+      "url": "https://www.nasscom.in/ntlf/",
+      "platform": "Website",
+      "image": "src/png/nasscom.png",
+      "imageAlt": "Nasscom Technology - UI/UX Design",
+      "brand": "NASSCOM NTLF",
+      "category": "Technology",
+      "accentColor": "#F26B3A"
+    },
+    {
+      "title": "Cyber Suraksha Drive - Security Awareness Campaign UI/UX Design",
+      "description": "UI design for Data Security Council of India’s Cyber Security Awareness Month 2025 campaign, a nationwide initiative promoting digital safety and educating citizens about online threats and cybersecurity best practices.",
+      "url": "https://www.dsci.in/cyber-security-awareness-month-2025/",
+      "platform": "Website",
+      "image": "src/png/dsci.png",
+      "imageAlt": "Cyber Suraksha Drive",
+      "brand": "Cyber Suraksha Drive",
+      "category": "Cybersecurity",
+      "accentColor": "#2D7FF9"
+    },
+    {
+      "title": "GHD Infra - UI/UX Design",
+      "description": "UI design for GHD Group, showcasing luxurious vacation homes and premium communities in Goa with a focus on comfort, modern design, and strong investment value.",
+      "url": "https://ghdinfra.com/",
+      "platform": "Website",
+      "image": "src/png/ghd.png",
+      "imageAlt": "GHD Infra",
+      "brand": "GHD Infra",
+      "category": "Real estate",
+      "accentColor": "#1FA37A"
+    },
+    {
+      "title": "Healyos -Physiotherapist in Pune | Home Services & Clinic Treatments",
+      "description": "UI design for Healyos, a healthcare platform focused on making physiotherapy more accessible through home services and clinic treatments in Pune.",
+      "url": "https://www.healyos.com/",
+      "platform": "Website",
+      "image": "src/png/health.png",
+      "imageAlt": "Healyos",
+      "brand": "Healyos",
+      "category": "Healthcare",
+      "accentColor": "#19B5A5"
+    },
+    {
+      "title": "Chandan Sharma - Portfolio Website UI/UX Design",
+      "description": "Chandan Sharma is a leading digital marketing strategist in India, known for building impactful online brands through a blend of creativity, strategy, and technology. He is also a published author with a personal collection of poetry.",
+      "url": "https://sharmachandan.in/",
+      "platform": "Website",
+      "image": "src/png/chandan.png",
+      "imageAlt": "Chandan Sharma - Portfolio Website UI/UX Design",
+      "brand": "Chandan Sharma",
+      "category": "Personal brand",
+      "accentColor": "#F5B83D"
+    },
+    {
+      "title": "Sancheti Orthopedic Hospital - UI/UX Design",
+      "description": "Sancheti is recognized as the best orthopaedic hospital in Western India. As a leading bone specialist hospital, we provide comprehensive care for all orthopaedic needs through our expert team of specialists.",
+      "url": "https://sanchetihospital.org/",
+      "platform": "Website",
+      "image": "src/png/hos.png",
+      "imageAlt": "Sancheti Orthopedic Hospital",
+      "brand": "Sancheti Hospital",
+      "category": "Healthcare",
+      "accentColor": "#2E86DE"
+    },
+    {
+      "title": "Vaultify: Financial App Design",
+      "description": "Vaultify helps users track expenses, manage budgets, and visualize their financial goals with ease. Designed for both usability and aesthetic appeal, the interface balances functionality with a user-friendly design.",
+      "url": "https://www.behance.net/gallery/224284721/Vaultify-Financial-App-Design",
+      "platform": "Behance",
+      "image": "src/png/vaultify.png",
+      "imageAlt": "Kaashth Kari Project",
+      "brand": "Vaultify",
+      "category": "Fintech",
+      "accentColor": "#6C5CE7"
+    },
+    {
+      "title": "Case Study: MPokketApp",
+      "description": "This case study analyzes the interface design of the mPokket mobile app, a lending platform aimed at students and young professionals. It evaluates the app's target audience, usability, and key design challenges.",
+      "url": "https://www.behance.net/gallery/224218905/Case-Study-MPokket-App",
+      "platform": "Behance",
+      "image": "src/png/mpokket.png",
+      "imageAlt": "netflix clone website preview image",
+      "brand": "mPokket",
+      "category": "Fintech",
+      "accentColor": "#19C37D"
+    },
+    {
+      "title": "Case Study: Souled store App",
+      "description": "This project foucs on redesigning the UX, refining navigation, and optimizing user flows like course searches, all while maintaining the brand's identity and visual appeal.",
+      "url": "https://www.behance.net/gallery/216495357/Case-Study-Souled-store-App",
+      "platform": "Behance",
+      "image": "src/png/souled.png",
+      "imageAlt": "fashion icon",
+      "brand": "The Souled Store",
+      "category": "Fashion",
+      "accentColor": "#E63946"
+    },
+    {
+      "title": "UI UX: Dot & Key",
+      "description": "Dot & Key is a skincare brand that focuses on creating products that ar innovative, effective, and safe. Known for their unique formulations and high-quality ingredients.",
+      "url": "https://www.behance.net/gallery/212568913/UI-Study-Redesign-of-Dot-Key-App",
+      "platform": "Behance",
+      "image": "src/png/dotkey.png",
+      "imageAlt": "dotkey",
+      "brand": "Dot & Key",
+      "category": "Beauty",
+      "accentColor": "#FF7A59"
+    },
+    {
+      "title": "Food Line - Food Donation App",
+      "description": "An application that links food donors with organizations and individuals in need, streamlining the donation process and minimizing food waste.",
+      "url": "https://www.behance.net/gallery/195531883/FOODLINE-FOOD-DONATION-APP",
+      "platform": "Behance",
+      "image": "src/png/food.png",
+      "imageAlt": "Food Donation APP",
+      "brand": "Food Line",
+      "category": "Social impact",
+      "accentColor": "#FF9F1C"
+    },
+    {
+      "title": "Kaashth Kari - Banaras Wood Carving",
+      "description": "Craft Research and Documentation seeks to facilitate students' comprehension of the diverse crafts and cultural practices of India while fostering empathy towards artisans.",
+      "url": "https://www.behance.net/gallery/195738421/Craft-Research-Documentation-Banaras-Wood-Carving",
+      "platform": "Behance",
+      "image": "src/png/kashthkari.png",
+      "imageAlt": "KaashthKari Project",
+      "brand": "Kaashth Kari",
+      "category": "Craft research",
+      "accentColor": "#B7791F"
+    },
+    {
+      "title": "Aatank",
+      "description": "Aatank is the only terror you'll experience in the overwhelming surge of electrifying music, laughter, and an unforgettable new year's celebration",
+      "url": "https://www.behance.net/gallery/212956687/BRANDING-AND-PROMOTION-AATANK",
+      "platform": "Behance",
+      "image": "src/png/aatank.png",
+      "imageAlt": "aatank",
+      "brand": "Aatank",
+      "category": "Event branding",
+      "accentColor": "#FF3D71"
+    },
+    {
+      "title": "Branding & Promotion: Kaleido",
+      "description": "Kaleido is a hypothetical lifestyle brand that celebrates individuality and self expression through vibrant, and versatile products.",
+      "url": "https://www.behance.net/gallery/212953211/Branding-and-Promotion-Kaleido",
+      "platform": "Behance",
+      "image": "src/png/kaleido.png",
+      "imageAlt": "kaleido",
+      "brand": "Kaleido",
+      "category": "Lifestyle brand",
+      "accentColor": "#A855F7"
+    },
+    {
+      "title": "METROSPOTTER",
+      "description": "METROSPOTTER offers real-time updates on your current location, upcoming stations, and transfer points, ensuring that you never miss your stop.",
+      "url": "https://www.behance.net/gallery/205169173/Case-Study-Delhi-Metro/modules/1164716079",
+      "platform": "Behance",
+      "image": "src/png/metro.png",
+      "imageAlt": "Metro",
+      "brand": "Metrospotter",
+      "category": "Transit",
+      "accentColor": "#F25C54"
+    },
+    {
+      "title": "Case Study: FDDI Website",
+      "description": "This case study explores the user experience design process for the FDDI website, focusing on enhancing usability and accessibility.",
+      "url": "https://www.behance.net/gallery/195920205/UX-Case-study-FDDI-website",
+      "platform": "Behance",
+      "image": "src/png/fddi.png",
+      "imageAlt": "FDDI",
+      "brand": "FDDI",
+      "category": "Education",
+      "accentColor": "#3B82F6"
+    },
+    {
+      "title": "Fashion Styling: Fashion Icon Looks",
+      "description": "This project explores iconic looks from legendary figures in fashion, blending timeless elegance with contemporary flair to create bold, statement-making ensembles.",
+      "url": "https://www.behance.net/gallery/214702325/Fashion-Styling-Fashion-Icon-Looks",
+      "platform": "Behance",
+      "image": "src/png/fashion-icon.png",
+      "imageAlt": "fashion icon",
+      "brand": "Fashion Icon Looks",
+      "category": "Styling",
+      "accentColor": "#EC4899"
+    },
+    {
+      "title": "Fashion Styling: Editorial Shoot",
+      "description": "Designed and executed captivating fashion looks for editorial shoots, blending creativity with current trends to enhance brand identity.",
+      "url": "https://www.behance.net/gallery/208087369/Fashion-Styling-Editorial-Shoot",
+      "platform": "Behance",
+      "image": "src/png/fashion.png",
+      "imageAlt": "qr generator website preview image",
+      "brand": "Editorial Shoot",
+      "category": "Styling",
+      "accentColor": "#F97316"
+    }
+  ],
+  "stats": {
+    "experienceCount": 9,
+    "projectCount": 23
+  }
+}
