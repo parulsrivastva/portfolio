@@ -25,49 +25,19 @@
   <meta name="theme-color" content="#f6f4ee" />
   <meta name="color-scheme" content="light dark" />
   <script>
-    // apply the saved theme before first paint (light is the default)
+    // theme before first paint: a saved choice wins, otherwise follow the system setting
     (function () {
-      var t = "light";
-      try { t = localStorage.getItem("rd-theme") === "dark" ? "dark" : "light"; } catch (e) {}
+      var t = "light", saved = null;
+      try { saved = localStorage.getItem("rd-theme"); } catch (e) {}
+      if (saved === "dark" || saved === "light") t = saved;
+      else if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
       var q = {};
       try { q = new URLSearchParams(location.search); } catch (e) { q = { get: function () { return null; } }; }
-      if (q.get("theme") === "dark" || q.get("theme") === "light") {
-        t = q.get("theme");
-        try { localStorage.setItem("rd-theme", t); } catch (e) {}
-      }
+      if (q.get("theme") === "dark" || q.get("theme") === "light") t = q.get("theme");
       document.documentElement.setAttribute("data-theme", t);
       var m = document.querySelector('meta[name="theme-color"]');
       if (m) m.setAttribute("content", t === "dark" ? "#11111b" : "#f6f4ee");
 
-      // palette: { a, b, g } saved in localStorage, or passed in the link (?a=d1e659&b=8b7cff&g=1)
-      var hex = function (v) { return /^[0-9a-f]{6}$/i.test(v || "") ? "#" + v.toLowerCase() : null; };
-      var rgb = function (h) { return [1, 3, 5].map(function (i) { return parseInt(h.substr(i, 2), 16); }); };
-      var lum = function (c) {
-        var l = c.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
-        return 0.2126 * l[0] + 0.7152 * l[1] + 0.0722 * l[2];
-      };
-      window.rdApplyPalette = function (p) {
-        var r = document.documentElement, A = rgb(p.a), B = rgb(p.b);
-        r.style.setProperty("--rd-a", p.a);
-        r.style.setProperty("--rd-a2", p.b);
-        r.style.setProperty("--rd-a-rgb", A.join(", "));
-        r.style.setProperty("--rd-a2-rgb", B.join(", "));
-        var L = p.g ? (lum(A) + lum(B)) / 2 : lum(A);
-        r.style.setProperty("--rd-on-a", L > 0.3 ? "#12130a" : "#ffffff");
-        if (p.g) r.setAttribute("data-grad", "1"); else r.removeAttribute("data-grad");
-      };
-      var pal = null;
-      var qa = hex(q.get("a")), qb = hex(q.get("b"));
-      if (qa && qb) {
-        pal = { a: qa, b: qb, g: q.get("g") === "1" ? 1 : 0 };
-        try { localStorage.setItem("rd-palette", JSON.stringify(pal)); } catch (e) {}
-      } else {
-        try {
-          var sv = JSON.parse(localStorage.getItem("rd-palette") || "null");
-          if (sv && hex((sv.a || "").slice(1)) && hex((sv.b || "").slice(1))) pal = sv;
-        } catch (e) {}
-      }
-      if (pal) window.rdApplyPalette(pal);
     })();
   </script>
   <meta name="description"
@@ -122,9 +92,6 @@
         <li><a href="#about">About</a></li>
       </ul>
       <div class="rd-nav-actions">
-        <button class="rd-pal" id="rd-pal" type="button" aria-expanded="false" aria-controls="rd-pop" aria-label="Choose colour palette" title="Colour palette">
-          <span class="rd-pal-dot" aria-hidden="true"></span>
-        </button>
         <button class="rd-theme" id="rd-theme" type="button" aria-pressed="false" aria-label="Switch to dark theme" title="Switch theme">
           <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
           <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
@@ -180,6 +147,16 @@
         <div class="rd-scene-wrap">
           <svg class="rd-scene" id="rd-scene" viewBox="0 0 720 540" role="group" aria-label="An illustrated desk. Each object is interactive.">
           <defs>
+            <radialGradient id="rd-shadeDark" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#06060b" stop-opacity="0.6"/>
+              <stop offset="0.6" stop-color="#06060b" stop-opacity="0.38"/>
+              <stop offset="1" stop-color="#06060b" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="rd-shadeSoft" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#2a2f63" stop-opacity="0.3"/>
+              <stop offset="0.6" stop-color="#2a2f63" stop-opacity="0.15"/>
+              <stop offset="1" stop-color="#2a2f63" stop-opacity="0"/>
+            </radialGradient>
             <radialGradient id="rd-wallglow" cx="0.3" cy="0.55" r="0.5">
               <stop offset="0" stop-color="#d1e659" stop-opacity="0.22"/>
               <stop offset="1" stop-color="#d1e659" stop-opacity="0"/>
@@ -295,7 +272,7 @@
           </g>
 
           <!-- darkness when the lamp is off -->
-          <rect class="rd-shade" x="0" y="0" width="720" height="540" fill="#06060b"/>
+          <rect class="rd-shade" x="0" y="0" width="720" height="540" fill="url(#rd-shadeDark)"/>
 
           <!-- laptop: work -->
           <a class="rd-obj rd-laptop" href="#projects" data-hint="See my work" aria-label="Laptop: see my work" style="--ox:335px;--oy:430px">
@@ -561,21 +538,6 @@
       </div>
     </div>
   </footer>
-    <!-- Palette picker -->
-  <div class="rd-pop" id="rd-pop" role="dialog" aria-label="Colour palette" aria-hidden="true">
-    <div class="rd-pop-head"><b>Colour palette</b><span>Pick a look, or make your own</span></div>
-    <div class="rd-pop-preview"><span>Live preview</span><i>Hire me</i></div>
-    <div class="rd-swatches" id="rd-swatches"></div>
-    <div class="rd-pop-row">
-      <label>Primary <input type="color" id="rd-c1" value="#d1e659" aria-label="Primary colour" /></label>
-      <label>Accent <input type="color" id="rd-c2" value="#8b7cff" aria-label="Secondary colour" /></label>
-    </div>
-    <button class="rd-switch" id="rd-grad" type="button" aria-pressed="false"><span>Use gradient fills</span><em></em></button>
-    <div class="rd-pop-actions">
-      <button class="is-main" id="rd-share" type="button">Copy share link</button>
-      <button id="rd-reset" type="button">Reset</button>
-    </div>
-  </div>
   <div class="rd-toast" role="status" aria-live="polite"></div>
   <!-- footer ends here -->
 
